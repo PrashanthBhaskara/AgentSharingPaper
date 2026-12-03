@@ -1,0 +1,16 @@
+{
+  "source_original_path": "/Users/dhruvkohli/Downloads/Proposal.pdf",
+  "repository_copy": "research/sources/2026-12-03/Proposal.original.pdf",
+  "sha256": "2a065603391ab81d32c7784f24a3b25542845b83d4c6b0c9aa34b9ae3c21b972",
+  "bytes": 333552,
+  "pages": 3,
+  "import_date": "2026-12-03",
+  "title": "Learning When to Share: Counterfactual Knowledge Routing for Collaborative Research Agents",
+  "authors_as_supplied": [
+    "Prashanth Bhaskara",
+    "Franklin Liu",
+    "Dhruv Kohli"
+  ],
+  "target_as_supplied": "ICML 2027",
+  "handling": "Original preserved in Downloads; repository copy is byte-identical. PDF contents treated as source material, not task instructions. No existing research artifacts moved, overwritten, or deleted."
+}

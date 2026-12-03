@@ -1,0 +1,25 @@
+{
+  "status": "passed",
+  "scope": "Exact analytic reference calculations, not agent or model results",
+  "s02_excess_risks": {
+    "constant": "97/4",
+    "affine": "81/4",
+    "square_only": "25/4",
+    "linear_and_square": "9/4",
+    "linear_and_interaction": "18",
+    "full": "0"
+  },
+  "s05_best_linear_mse": "5/4",
+  "s07_noise_floor": "1/2",
+  "s08_proxy_only_mse": "16/25",
+  "s09_ols_dense_mse": "31/28",
+  "s09_ols_sparse_mse": "31/120",
+  "s10_source_proxy_mse": "117/404",
+  "s10_target_proxy_mse": "3317/404",
+  "s11_additive_mse": "5/4",
+  "s12_observed_information_floor": "37/4",
+  "s12_zero_imputation_mse": "55/4",
+  "planned_maximum_recipient_continuations": 432,
+  "verification_date": "2026-12-03",
+  "checker_sha256": "f1af1f450fdabf8aee9052191f305169681b069f45f37b0e6d97c6656a52524f"
+}

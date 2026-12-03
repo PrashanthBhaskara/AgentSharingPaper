@@ -1,0 +1,165 @@
+
+=== PAGE 1 ===
+                                      Learning When to Share
+                 Counterfactual Knowledge Routing for Collaborative Research Agents
+                                   Prashanth Bhaskara · Franklin Liu · Dhruv Kohli
+                                             Research proposal · ICML 2027
+
+1. Research Question
+Can multi-agent research systems learn when, what, and with whom to share knowledge by estimating
+the causal effect of communication on downstream task performance?
+We consider multi-agent systems in which agents pursue the same downstream objective through different approaches.
+Existing collaboration methods exchange summaries or memories, but relevant discoveries may be redundant or
+harmful. We study whether controlled communication interventions can train selective sharing policies that improve
+collective performance over independent workflows. Our prior Island-based research workflow [1] provides one
+experimental testbed, not the scope of the proposed method.
+
+2. Related Work and Gaps
+Prior work                     Existing contribution                       Gap relevant to this proposal
+Agent Workflow Memory [2]; Store and reuse experiences; learn trans-       Recipient-specific effects of sharing a discovery dur-
+MCMA [3]                      ferable abstractions                         ing research
+Break It Down, Pass It On [4] Identifies and transfers reusable agent      Downstream consequences for the recipient’s ongo-
+                              skills                                       ing search
+Shapley Message Value [5]     Attributes contributions to messages in      Interventions on long-horizon research outcomes
+                              multi-agent RL
+Information bottleneck [6]; Communication trade-offs; information-         Learning to select discoveries using measured per-
+CoSIR [7]                     value rewards                                formance changes
+The Interaction Tax [8]       Full-solution exchange can homogenize        Test whether selective discovery sharing preserves
+                              agents and reduce solution diversity         diversity while improving outcomes
+Targeted gap. While selective communication and utility-aware memory are established, it is less clear whether
+checkpoint-level causal transfer effects are predictable across unseen research trajectories, or whether using such
+predictions improves full research workflows.
+
+3. Hypotheses
+• H1 — Heterogeneity: The same discovery can help, have no measurable effect, or harm different recipient
+  agents.
+• H2 — Predictability: A model can rank candidate discoveries by their expected benefit on unseen research
+  episodes, beyond semantic similarity or evidence quality.
+• H3 — Utility: Routing only predicted-useful discoveries improves final research quality at a matched compute
+  and communication budget.
+
+4. Framework
+Discovery and intervention. Each donor agent produces a standardized discovery d containing a finding, supporting
+evidence, applicable conditions, and limitations. At a fixed communication checkpoint, duplicate recipient agent j in
+state sjt : the treated continuation receives d and the control receives nothing. Both continue for H iterations with
+identical tools and research budgets.
+Conditional causal transfer gain. For a pre-specified downstream research-quality score Uj , define
+
+                                   τij (d, sjt ; H) = E[Uj (d; H) − Uj (∅; H) | d, sjt ] .                                   (1)
+
+Repeated matched continuations estimate positive, zero, or negative transfer effects. These noisy estimates provide
+supervision for learning when knowledge is useful to a particular recipient. We try to learn this function.
+
+5. Experiments
+We propose three candidate environments to study the same question: when does transferring an intermediate
+discovery improve an agent’s subsequent research? In each, agents pursue a common downstream objective through
+different approaches, with checkpoint comparisons of independent continuation and knowledge sharing.
+
+
+                                                             1
+
+=== PAGE 2 ===
+• Execution-algorithm research. Extend the existing execution-research setting: agents explore position-,
+  aggressor-flow-, or volatility-based approaches to the same execution objective. Share standardized discoveries
+  from successful or failed experiments; measure downstream out-of-sample execution performance.
+• Kaggle-style ML research. Agents independently develop predictive models for the same dataset, exploring
+  different features, architectures, or validation methods. Test whether sharing standardized discoveries (e.g., useful
+  features or failure modes) improves held-out predictive performance. Candidate tasks could come from Kaggle or
+  MLE-bench.
+• Established research-agent benchmarks. Explore ScienceAgentBench, ResearchGym, DiscoveryBench, or
+  AstaBench. Select a benchmark with reproducible task scoring and sufficient intermediate research steps to
+  introduce controlled sharing interventions.
+Across these settings, we could vary datasets, task difficulty, or agent approaches to investigate whether some research
+problems systematically benefit more from collaboration. The exact benchmarks and scale remain open pending a
+pilot.
+
+6. Evaluation
+Within a task: measure final research quality under the same research and inference budgets, using domain-
+appropriate metrics (e.g., held-out execution performance, predictive accuracy, or benchmark task success). Across
+tasks: normalize utilities within each task family before aggregating improvements; report uncertainty across
+independent runs.
+A potential domain-level collaboration gain is
+                                                    [︂                          ]︂
+                                         GD = Eq∼D U   ˜︁ share − U
+                                                                  ˜︁ independent ,                              (2)
+                                                         q          q
+
+
+where D is a domain or task family and U˜︁q is a pre-specified normalized score. Comparing GD across domains could
+reveal which types of research benefit most from collaboration. Also report communication cost, negative-transfer
+frequency, and improvements over simple sharing policies. This domain comparison is exploratory, not an assumed
+universal ranking.
+References
+[1] Architecting the Research Loop: Design Choices for Hypothesis-Generating Agents. 2026. https://frank22lin.github.io/files/
+    architecting-the-research-loop.pdf.
+[2] Agent Workflow Memory. arXiv:2409.07429, 2024.
+[3] Learning How to Remember: A Meta-Cognitive Management Method for Structured and Transferable Agent Memory. arXiv:2601.07470,
+    2026.
+[4] Break It Down, Pass It On: Cross-Task Skill Transfer in LLM Agents. arXiv:2608.20274, 2026.
+[5] Efficient Multi-Agent Communication via Shapley Message Value. IJCAI, 2022.
+[6] When Do Multi-Agent Systems Help? An Information Bottleneck Perspective. arXiv:2607.16133, 2026.
+[7] Training LLMs for Multi-Agent Collaboration with Verifiable Information Rewards. arXiv:2610.17893, 2026.
+[8] Ann, Liu, and Tan. The Interaction Tax: When Communication Erases Diversity in Multi-Agent Teams. ICML, 2026. https:
+    //arxiv.org/abs/2608.23541.
+
+
+
+
+                                                               2
+
+=== PAGE 3 ===
+7. Initial Sandbox Experiment: Conditional Knowledge Transfer
+7.1    Synthetic Research Environment
+Generate synthetic datasets from known data-generating processes (DGPs), hidden from the research agents.
+For example:
+                                       Y = 2X1 + 3X22 + 1.5X3 X4 + ϵ,
+where Xi ∼ N (0, 1) and ϵ ∼ N (0, σ 2 ).
+Objective: Discover the underlying relationships and minimize prediction error on held-out data.
+
+
+7.2    Independent Research Agents
+Deploy multiple agents to independently investigate the same prediction problem. Agents receive identical initial
+datasets and research objectives, but independently formulate hypotheses, conduct experiments, and generate
+discoveries under a fixed research budget.
+
+
+7.3    Standardized Discoveries
+Agents periodically produce structured discoveries containing:
+• Finding
+• Supporting evidence
+• Applicable conditions
+• Limitations
+Examples include predictive relationships, useful feature transformations, failed approaches, and methodological
+insights.
+
+
+7.4    Knowledge Transfer Experiments
+At predefined checkpoints, conduct matched treatment/control experiments for selected discovery-recipient pairs.
+• Treatment: Recipient receives the discovery.
+• Control: Recipient continues without the discovery.
+Compare subsequent research performance across repeated continuation runs to estimate the marginal effect of
+sharing.
+
+
+7.5    Marginal Gain Estimation
+A separate Transfer Evaluator extracts five features for each discovery-recipient pair:
+
+                           Feature            Description
+                           Evidence quality Strength of supporting evidence
+                           Novelty          Degree of new information for the recipient
+                           Applicability    Relevance to current research
+                           Complementarity Whether it fills a knowledge gap
+                           Contradiction    Conflict with existing findings
+
+Fit a linear regression:
+                                                                5
+                                                               ∑︂
+                                            τ̂ (d, s) = β0 +         βk xk (d, s).
+                                                               k=1
+
+The target is the observed difference in final research utility between treatment and control.
+Evaluate on held-out tasks using out-of-sample R2 , RMSE, sign accuracy, and ranking correlation.
+
+
+
+                                                           3
