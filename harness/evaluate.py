@@ -89,8 +89,12 @@ def load_task(task_dir) -> Task:
     return _TASK_CACHE[task_dir]
 
 
-def evaluate(task_dir, model_path, log_dir=None, timeout=DEFAULT_TIMEOUT, threads=DEFAULT_THREADS, meta=None):
-    """Score one submission. Returns (public, private) dicts; appends private to log_dir."""
+def evaluate(task_dir, model_path, log_dir=None, timeout=DEFAULT_TIMEOUT, threads=DEFAULT_THREADS, meta=None,
+             keep_preds=False):
+    """Score one submission. Returns (public, private) dicts; appends private to log_dir.
+
+    keep_preds=True adds private["preds"] = {"val": array, "test": array} (not written to the log).
+    """
     task = load_task(task_dir)
     src = Path(model_path).read_text()
     sha = hashlib.sha256(src.encode()).hexdigest()[:12]
@@ -140,6 +144,8 @@ def evaluate(task_dir, model_path, log_dir=None, timeout=DEFAULT_TIMEOUT, thread
         U=task.utility(test_mse),
         val_U=(task.mse_mean_val - val_mse) / (task.mse_mean_val - task.noise_var),
     )
+    if keep_preds:
+        private["preds"] = {"val": p_val, "test": p_test}
     return _finish(task, public, private, src, log_dir, meta)
 
 
@@ -151,7 +157,7 @@ def _finish(task, public, private, src, log_dir, meta):
         n = sum(1 for _ in open(log_path)) if log_path.exists() else 0
         (log_dir / "submissions" / f"{n:03d}_{public['submission']}.py").write_text(src)
         rec = dict(n=n, time=time.strftime("%Y-%m-%dT%H:%M:%S"), task=task.task_id,
-                   **public, **private, meta=meta or {})
+                   **public, **{k: v for k, v in private.items() if k != "preds"}, meta=meta or {})
         with open(log_path, "a") as f:
             f.write(json.dumps(rec) + "\n")
     return public, private
