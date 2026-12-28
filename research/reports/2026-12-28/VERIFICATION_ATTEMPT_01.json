@@ -1,0 +1,6 @@
+{
+  "status": "environment_error",
+  "command": "python3 -B research/imports/2026-12-28/verify_import_readonly.py",
+  "error": "ModuleNotFoundError: No module named numpy",
+  "resolution": "Use the already installed scientific interpreter selected by python; no dependencies installed and no data modified."
+}

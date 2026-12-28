@@ -1,0 +1,175 @@
+{
+  "verification_date": "2026-12-28",
+  "status": "passed",
+  "scope": "Import hashes, AST parsing, static checker fixtures, CSV integrity, and direct CPU reference fits; not agent or sharing results",
+  "upstream_unit_tests_executed": false,
+  "reason": "Stock evaluator/pytest/pilot cleanup and overwrite behavior conflicts with preservation instructions",
+  "imported_file_hashes_verified": 91,
+  "original_file_hashes_verified": 16,
+  "python_sources_parsed": 22,
+  "valid_sources_accepted": 3,
+  "invalid_sources_rejected": 8,
+  "datasets": [
+    {
+      "task": "dataset/main/main_000",
+      "rows": {
+        "train": 1000,
+        "val": 500,
+        "test": 5000
+      }
+    },
+    {
+      "task": "dataset/main/main_001",
+      "rows": {
+        "train": 1000,
+        "val": 500,
+        "test": 5000
+      }
+    },
+    {
+      "task": "dataset/main/main_002",
+      "rows": {
+        "train": 1000,
+        "val": 500,
+        "test": 5000
+      }
+    },
+    {
+      "task": "dataset/main/main_003",
+      "rows": {
+        "train": 1000,
+        "val": 500,
+        "test": 5000
+      }
+    },
+    {
+      "task": "dataset/main/main_004",
+      "rows": {
+        "train": 1000,
+        "val": 500,
+        "test": 5000
+      }
+    },
+    {
+      "task": "dataset/main/main_005",
+      "rows": {
+        "train": 1000,
+        "val": 500,
+        "test": 5000
+      }
+    },
+    {
+      "task": "dataset/main/main_006",
+      "rows": {
+        "train": 1000,
+        "val": 500,
+        "test": 5000
+      }
+    },
+    {
+      "task": "dataset/main/main_007",
+      "rows": {
+        "train": 1000,
+        "val": 500,
+        "test": 5000
+      }
+    },
+    {
+      "task": "dataset/main/main_008",
+      "rows": {
+        "train": 1000,
+        "val": 500,
+        "test": 5000
+      }
+    },
+    {
+      "task": "dataset/main/main_009",
+      "rows": {
+        "train": 1000,
+        "val": 500,
+        "test": 5000
+      }
+    },
+    {
+      "task": "dataset/regime_v1/regime_v1_000",
+      "rows": {
+        "train": 1500,
+        "val": 750,
+        "test": 10000
+      }
+    }
+  ],
+  "fixed_baseline_replays": [
+    {
+      "task": "dataset/main/main_000",
+      "noise_variance": 1.0,
+      "models": [
+        {
+          "model": "training_mean",
+          "validation_mse": 2.1185140214031453,
+          "test_mse": 2.0692106920768807,
+          "test_U": 0.0,
+          "oracle_privileged": false
+        },
+        {
+          "model": "raw_feature_lasso_cv5",
+          "validation_mse": 1.4951464073661271,
+          "test_mse": 1.3784759215370763,
+          "test_U": 0.6460230669767167,
+          "oracle_privileged": false
+        },
+        {
+          "model": "exact_answer_key_basis_ols",
+          "validation_mse": 1.0194165324584017,
+          "test_mse": 0.9781272350288742,
+          "test_U": 1.0204569269024415,
+          "oracle_privileged": true
+        }
+      ]
+    },
+    {
+      "task": "dataset/regime_v1/regime_v1_000",
+      "noise_variance": 0.42857142857142866,
+      "models": [
+        {
+          "model": "training_mean",
+          "validation_mse": 1.4688897439093065,
+          "test_mse": 1.47478065719981,
+          "test_U": 0.0,
+          "oracle_privileged": false
+        },
+        {
+          "model": "raw_feature_lasso_cv5",
+          "validation_mse": 1.005878949652457,
+          "test_mse": 1.045960507000605,
+          "test_U": 0.4098799154748462,
+          "oracle_privileged": false
+        },
+        {
+          "model": "gradient_boosting_250_depth3_seed0",
+          "validation_mse": 0.8955779641155144,
+          "test_mse": 0.9208252832926631,
+          "test_U": 0.5294881355934918,
+          "oracle_privileged": false
+        },
+        {
+          "model": "exact_answer_key_basis_ols",
+          "validation_mse": 0.412799106413673,
+          "test_mse": 0.43606223083385875,
+          "test_U": 0.9928400533493181,
+          "oracle_privileged": true
+        }
+      ]
+    }
+  ],
+  "versions": {
+    "python": "3.12.4",
+    "numpy": "1.26.4",
+    "pandas": "2.2.3",
+    "scipy": "1.15.3",
+    "scikit_learn": "1.8.0"
+  },
+  "warnings": [],
+  "elapsed_seconds": 9.689,
+  "interpreter": "/opt/anaconda3/bin/python"
+}
