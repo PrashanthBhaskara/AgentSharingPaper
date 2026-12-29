@@ -89,6 +89,10 @@ $$
 
 Here $\mathrm{MSE}_{\text{mean}}$ is the test MSE of predicting the mean of train `y`, and $\sigma^2$ is `noise_var` in `answer_key.json`. $\tilde U = 0$ is no better than the mean; $\tilde U = 1$ matches the true function.
 
+## Second bank: `regime_v1` (experimental)
+
+`dataset/main/` saturates after one research iteration (pilot1: test U~ of about 0.95 to 1.0 at t=1). `dataset/generate_regime.py` builds a harder bank with saturating, sine-of-product and gated (regime-switching) terms; the frozen candidate is `dataset/regime_v1/regime_v1_000`. See [`docs/regime_v1.md`](docs/regime_v1.md) for the DGP, how to test the bank, and how to build features for the marginal-gain regression.
+
 ## Possible extensions (not implemented)
 
 Correlated proxy features, heavy-tailed noise, test-time covariate shift (extrapolation), non-Gaussian feature marginals, and terms that share features.

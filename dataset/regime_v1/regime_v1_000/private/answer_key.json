@@ -1,0 +1,176 @@
+{
+  "task_id": "regime_v1_000",
+  "seed": 20261223,
+  "task_index": 0,
+  "family": "regime_v1",
+  "p": 100,
+  "n_train": 1500,
+  "n_val": 750,
+  "n_test": 10000,
+  "noise_var": 0.42857142857142866,
+  "sigma": 0.6546536707079772,
+  "signal_var": 1.0,
+  "r2_oracle": 0.7,
+  "terms": [
+    {
+      "type": "lin",
+      "features": [
+        78
+      ],
+      "share": 0.075,
+      "coef": 0.27386127875258304,
+      "feature_names": [
+        "x079"
+      ]
+    },
+    {
+      "type": "lin",
+      "features": [
+        74
+      ],
+      "share": 0.075,
+      "coef": 0.27386127875258304,
+      "feature_names": [
+        "x075"
+      ]
+    },
+    {
+      "type": "tanh",
+      "features": [
+        89
+      ],
+      "share": 0.075,
+      "coef": -0.27386127875258304,
+      "scale": 1.7617665548494643,
+      "std": 0.7713782655233914,
+      "feature_names": [
+        "x090"
+      ]
+    },
+    {
+      "type": "tanh",
+      "features": [
+        97
+      ],
+      "share": 0.075,
+      "coef": 0.27386127875258304,
+      "scale": 1.3600563658259572,
+      "std": 0.7114000270289379,
+      "feature_names": [
+        "x098"
+      ]
+    },
+    {
+      "type": "sin_product",
+      "features": [
+        80,
+        7
+      ],
+      "share": 0.1,
+      "coef": 0.31622776601683794,
+      "scale": 1.1715989168586332,
+      "std": 0.5511275190912489,
+      "feature_names": [
+        "x081",
+        "x008"
+      ]
+    },
+    {
+      "type": "sin_product",
+      "features": [
+        11,
+        56
+      ],
+      "share": 0.1,
+      "coef": 0.31622776601683794,
+      "scale": 0.8340788280922607,
+      "std": 0.492870415016573,
+      "feature_names": [
+        "x012",
+        "x057"
+      ]
+    },
+    {
+      "type": "gated_linear",
+      "features": [
+        68,
+        79
+      ],
+      "share": 0.125,
+      "coef": 0.3535533905932738,
+      "threshold": -0.44810129423956,
+      "above": true,
+      "gate_probability": 0.6729599529807071,
+      "feature_names": [
+        "x069",
+        "x080"
+      ]
+    },
+    {
+      "type": "gated_square",
+      "features": [
+        60,
+        79
+      ],
+      "share": 0.125,
+      "coef": 0.3535533905932738,
+      "threshold": -0.44810129423956,
+      "above": false,
+      "gate_probability": 0.3270400470192929,
+      "feature_names": [
+        "x061",
+        "x080"
+      ]
+    },
+    {
+      "type": "gated_linear",
+      "features": [
+        47,
+        82
+      ],
+      "share": 0.125,
+      "coef": 0.3535533905932738,
+      "threshold": -0.06694383401774162,
+      "above": true,
+      "gate_probability": 0.5266867916080551,
+      "feature_names": [
+        "x048",
+        "x083"
+      ]
+    },
+    {
+      "type": "gated_square",
+      "features": [
+        83,
+        82
+      ],
+      "share": 0.125,
+      "coef": 0.3535533905932738,
+      "threshold": -0.06694383401774162,
+      "above": false,
+      "gate_probability": 0.4733132083919449,
+      "feature_names": [
+        "x084",
+        "x083"
+      ]
+    }
+  ],
+  "relevant_features": [
+    "x008",
+    "x012",
+    "x048",
+    "x057",
+    "x061",
+    "x069",
+    "x075",
+    "x079",
+    "x080",
+    "x081",
+    "x083",
+    "x084",
+    "x090",
+    "x098"
+  ],
+  "generator": "dataset/generate_regime.py",
+  "notes": "Use basis() for exact functions; original pilot/oracle.py does not grade this family."
+}
