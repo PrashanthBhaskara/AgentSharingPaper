@@ -1,0 +1,519 @@
+{
+  "against_both": {
+    "helped": 1,
+    "hurt": 4
+  },
+  "alternative_controls": {
+    "helped": 10,
+    "hurt": 22,
+    "max": 0.014849274111769232,
+    "min": -0.05820521142113917,
+    "tied": 0
+  },
+  "attempts": {
+    "black-box/d1": {
+      "U": 0.8869391884872402,
+      "failed": false,
+      "risk": 0.11555025376776214,
+      "test_mse": 0.5408775872085342,
+      "val_mse": 0.5860137092791469
+    },
+    "black-box/d2": {
+      "U": 0.8185543182153925,
+      "failed": false,
+      "risk": 0.18092698991565082,
+      "test_mse": 0.6088060054320427,
+      "val_mse": 0.6431482307419611
+    },
+    "black-box/empty": {
+      "U": 0.88497914263148,
+      "failed": false,
+      "risk": 0.11742808537317967,
+      "test_mse": 0.5428245502443352,
+      "val_mse": 0.5660837306971824
+    },
+    "black-box/none": {
+      "U": 0.6976186071095787,
+      "failed": false,
+      "risk": 0.2972071016531786,
+      "test_mse": 0.7289345006605409,
+      "val_mse": 0.7650048021385707
+    },
+    "black-box/prefix": {
+      "U": 0.6978734698496261,
+      "failed": false,
+      "risk": 0.2971175398526231,
+      "test_mse": 0.7286813390660726,
+      "val_mse": 0.7647363058167146
+    },
+    "generalist/d1": {
+      "U": 0.9274773514386202,
+      "failed": false,
+      "risk": 0.07657650739715982,
+      "test_mse": 0.5006100064406329,
+      "val_mse": 0.5332448427401488
+    },
+    "generalist/d2": {
+      "U": 0.8328071699834225,
+      "failed": false,
+      "risk": 0.16652565987828766,
+      "test_mse": 0.5946482879145908,
+      "val_mse": 0.623176797932325
+    },
+    "generalist/empty": {
+      "U": 0.9657804062848964,
+      "failed": false,
+      "risk": 0.03540838255226104,
+      "test_mse": 0.4625626149855825,
+      "val_mse": 0.4725107844792945
+    },
+    "generalist/none": {
+      "U": 0.9855761954337067,
+      "failed": false,
+      "risk": 0.011653699921305835,
+      "test_mse": 0.44289895781961497,
+      "val_mse": 0.4481927937008355
+    },
+    "generalist/prefix": {
+      "U": 0.6954543153531026,
+      "failed": false,
+      "risk": 0.29907010416445184,
+      "test_mse": 0.7310843463063271,
+      "val_mse": 0.7710433788171427
+    },
+    "interaction/d1": {
+      "U": 0.9114798797053865,
+      "failed": false,
+      "risk": 0.09171640222373842,
+      "test_mse": 0.5165006990177191,
+      "val_mse": 0.5575418772365235
+    },
+    "interaction/empty": {
+      "U": 0.9528915118477695,
+      "failed": false,
+      "risk": 0.04126771532491461,
+      "test_mse": 0.475365479249028,
+      "val_mse": 0.472807381097873
+    },
+    "interaction/none": {
+      "U": 0.8435708970301263,
+      "failed": false,
+      "risk": 0.1538704359144217,
+      "test_mse": 0.5839564060763183,
+      "val_mse": 0.6064072729347556
+    },
+    "interaction/prefix": {
+      "U": 0.6972324227320617,
+      "failed": false,
+      "risk": 0.2972048453644017,
+      "test_mse": 0.7293181073531189,
+      "val_mse": 0.7643680937280345
+    },
+    "sparse-linear/d1": {
+      "U": 0.6953323668375538,
+      "failed": false,
+      "risk": 0.29933263933464344,
+      "test_mse": 0.7312054808457802,
+      "val_mse": 0.7637080309569542
+    },
+    "sparse-linear/d2": {
+      "U": 0.6968366008188486,
+      "failed": false,
+      "risk": 0.29767117433444495,
+      "test_mse": 0.7297112872532325,
+      "val_mse": 0.7638781482349732
+    },
+    "sparse-linear/empty": {
+      "U": 0.6973868013612516,
+      "failed": false,
+      "risk": 0.29727433256941915,
+      "test_mse": 0.72916475916299,
+      "val_mse": 0.7636412817693891
+    },
+    "sparse-linear/none": {
+      "U": 0.6962507235250551,
+      "failed": false,
+      "risk": 0.2986676917165661,
+      "test_mse": 0.7302932539613983,
+      "val_mse": 0.7643160137438803
+    },
+    "sparse-linear/prefix": {
+      "U": 0.6932033197218969,
+      "failed": false,
+      "risk": 0.30140507088235813,
+      "test_mse": 0.7333203170999837,
+      "val_mse": 0.7655317123327201
+    },
+    "transform/d1": {
+      "U": 0.8420385173081527,
+      "failed": false,
+      "risk": 0.15624329581847618,
+      "test_mse": 0.5854785575437065,
+      "val_mse": 0.6203697498982358
+    },
+    "transform/empty": {
+      "U": 0.9165130315045295,
+      "failed": false,
+      "risk": 0.08707945140699505,
+      "test_mse": 0.5115011422585197,
+      "val_mse": 0.5462728038434099
+    },
+    "transform/none": {
+      "U": 0.9746644016152997,
+      "failed": false,
+      "risk": 0.024921280248326096,
+      "test_mse": 0.4537379181206128,
+      "val_mse": 0.45824825015932014
+    },
+    "transform/prefix": {
+      "U": 0.6973381609402803,
+      "failed": false,
+      "risk": 0.2975680482272652,
+      "test_mse": 0.729213074921215,
+      "val_mse": 0.764948290744523
+    }
+  },
+  "by_recipient": {
+    "black-box": {
+      "control": 0.2971175398526231,
+      "delta_U": 0.15487328350169027,
+      "gain": 0.14887891801091666,
+      "helped": 2,
+      "hurt": 0,
+      "message": 0.14823862184170647,
+      "midpoint_gain": 0.05903419077119493,
+      "mse_reduction": 0.15383954274578415,
+      "n": 2,
+      "noisy_control": 0.7286813390660726,
+      "noisy_message": 0.5748417963202884,
+      "reduction_pct": 50.10775132453099,
+      "replay_gain": -0.030810536468526807,
+      "step1_gain": 0.14896847981147213,
+      "tied": 0
+    },
+    "generalist": {
+      "control": 0.011653699921305835,
+      "delta_U": -0.10543393472268531,
+      "gain": -0.10989738371641791,
+      "helped": 0,
+      "hurt": 2,
+      "message": 0.12155108363772374,
+      "midpoint_gain": -0.09802004240094031,
+      "mse_reduction": -0.10473018935799688,
+      "n": 2,
+      "noisy_control": 0.44289895781961497,
+      "noisy_message": 0.5476291471776118,
+      "reduction_pct": -943.0256867649254,
+      "replay_gain": -0.08614270108546271,
+      "step1_gain": -0.10989738371641791,
+      "tied": 0
+    },
+    "interaction": {
+      "control": 0.1538704359144217,
+      "delta_U": 0.06790898267526013,
+      "gain": 0.062154033690683286,
+      "helped": 1,
+      "hurt": 0,
+      "message": 0.09171640222373842,
+      "midpoint_gain": 0.00585267339592974,
+      "mse_reduction": 0.06745570705859916,
+      "n": 1,
+      "noisy_control": 0.5839564060763183,
+      "noisy_message": 0.5165006990177191,
+      "reduction_pct": 40.39374641484187,
+      "replay_gain": -0.05044868689882381,
+      "step1_gain": 0.062154033690683286,
+      "tied": 0
+    },
+    "sparse-linear": {
+      "control": 0.2986676917165661,
+      "delta_U": -0.00016623969685392037,
+      "gain": 0.0001657848820219021,
+      "helped": 1,
+      "hurt": 1,
+      "message": 0.2985019068345442,
+      "midpoint_gain": -0.00053089469155157,
+      "mse_reduction": -0.0001651300881080342,
+      "n": 2,
+      "noisy_control": 0.7302932539613983,
+      "noisy_message": 0.7304583840495064,
+      "reduction_pct": 0.05550814052536724,
+      "replay_gain": -0.001227574265125042,
+      "step1_gain": 0.0001657848820219021,
+      "tied": 0
+    },
+    "transform": {
+      "control": 0.024921280248326096,
+      "delta_U": -0.13262588430714695,
+      "gain": -0.13132201557015008,
+      "helped": 0,
+      "hurt": 1,
+      "message": 0.15624329581847618,
+      "midpoint_gain": -0.1002429299908156,
+      "mse_reduction": -0.13174063942309366,
+      "n": 1,
+      "noisy_control": 0.4537379181206128,
+      "noisy_message": 0.5854785575437065,
+      "reduction_pct": -526.9473087321454,
+      "replay_gain": -0.06916384441148113,
+      "step1_gain": -0.13132201557015008,
+      "tied": 0
+    }
+  },
+  "by_sender": {
+    "interaction": {
+      "control": 0.1580900529347053,
+      "delta_U": -0.041032046024467805,
+      "gain": -0.042251727052009615,
+      "helped": 2,
+      "hurt": 2,
+      "message": 0.2003417799867149,
+      "midpoint_gain": -0.054147972031630395,
+      "mse_reduction": -0.040758167293968445,
+      "n": 4,
+      "noisy_control": 0.5889028672419246,
+      "noisy_message": 0.6296610345358931,
+      "reduction_pct": -26.726366566187764,
+      "replay_gain": -0.06604421701125118,
+      "step1_gain": -0.04222933660187075,
+      "tied": 0
+    },
+    "transform": {
+      "control": 0.19032734185122918,
+      "delta_U": 0.049489375157571625,
+      "gain": 0.04453339117040324,
+      "helped": 2,
+      "hurt": 2,
+      "message": 0.14579395068082596,
+      "midpoint_gain": 0.010792034722260455,
+      "mse_reduction": 0.049159045852684435,
+      "n": 4,
+      "noisy_control": 0.6214574892308511,
+      "noisy_message": 0.5722984433781666,
+      "reduction_pct": 23.39831510136526,
+      "replay_gain": -0.022949321725882335,
+      "step1_gain": 0.044555781620542106,
+      "tied": 0
+    }
+  },
+  "checkpoints": {
+    "black-box": {
+      "control": 0.2971175398526231,
+      "prefix": 0.2971175398526231,
+      "replay": 0.11742808537317967,
+      "replay_difference": 0.17968945447944346,
+      "retained": [
+        "none"
+      ]
+    },
+    "generalist": {
+      "control": 0.011653699921305835,
+      "prefix": 0.29907010416445184,
+      "replay": 0.03540838255226104,
+      "replay_difference": -0.023754682630955204,
+      "retained": []
+    },
+    "interaction": {
+      "control": 0.1538704359144217,
+      "prefix": 0.2972048453644017,
+      "replay": 0.04126771532491461,
+      "replay_difference": 0.1126027205895071,
+      "retained": []
+    },
+    "sparse-linear": {
+      "control": 0.2986676917165661,
+      "prefix": 0.30140507088235813,
+      "replay": 0.29727433256941915,
+      "replay_difference": 0.0013933591471469442,
+      "retained": []
+    },
+    "transform": {
+      "control": 0.024921280248326096,
+      "prefix": 0.2975680482272652,
+      "replay": 0.08707945140699505,
+      "replay_difference": -0.06215817115866895,
+      "retained": []
+    }
+  },
+  "comparisons": [
+    {
+      "arm": "d1",
+      "control": 0.2971175398526231,
+      "delta_U": 0.18906571863761412,
+      "gain": 0.181567286084861,
+      "message": 0.11555025376776214,
+      "midpoint_gain": 0.09172255884513927,
+      "mse_reduction": 0.1878037518575384,
+      "noisy_control": 0.7286813390660726,
+      "noisy_message": 0.5408775872085342,
+      "recipient": "black-box",
+      "replay_gain": 0.001877831605417532,
+      "retained_prefix": false,
+      "sender": "transform",
+      "step1_gain": 0.18165684788541647
+    },
+    {
+      "arm": "d2",
+      "control": 0.2971175398526231,
+      "delta_U": 0.12068084836576642,
+      "gain": 0.11619054993697231,
+      "message": 0.18092698991565082,
+      "midpoint_gain": 0.02634582269725058,
+      "mse_reduction": 0.11987533363402991,
+      "noisy_control": 0.7286813390660726,
+      "noisy_message": 0.6088060054320427,
+      "recipient": "black-box",
+      "replay_gain": -0.06349890454247115,
+      "retained_prefix": false,
+      "sender": "interaction",
+      "step1_gain": 0.11628011173752778
+    },
+    {
+      "arm": "d1",
+      "control": 0.011653699921305835,
+      "delta_U": -0.05809884399508647,
+      "gain": -0.06492280747585398,
+      "message": 0.07657650739715982,
+      "midpoint_gain": -0.05304546616037638,
+      "mse_reduction": -0.057711048621017946,
+      "noisy_control": 0.44289895781961497,
+      "noisy_message": 0.5006100064406329,
+      "recipient": "generalist",
+      "replay_gain": -0.04116812484489878,
+      "retained_prefix": false,
+      "sender": "transform",
+      "step1_gain": -0.06492280747585398
+    },
+    {
+      "arm": "d2",
+      "control": 0.011653699921305835,
+      "delta_U": -0.15276902545028415,
+      "gain": -0.15487195995698183,
+      "message": 0.16652565987828766,
+      "midpoint_gain": -0.14299461864150423,
+      "mse_reduction": -0.15174933009497582,
+      "noisy_control": 0.44289895781961497,
+      "noisy_message": 0.5946482879145908,
+      "recipient": "generalist",
+      "replay_gain": -0.13111727732602663,
+      "retained_prefix": false,
+      "sender": "interaction",
+      "step1_gain": -0.15487195995698183
+    },
+    {
+      "arm": "d1",
+      "control": 0.1538704359144217,
+      "delta_U": 0.06790898267526013,
+      "gain": 0.062154033690683286,
+      "message": 0.09171640222373842,
+      "midpoint_gain": 0.00585267339592974,
+      "mse_reduction": 0.06745570705859916,
+      "noisy_control": 0.5839564060763183,
+      "noisy_message": 0.5165006990177191,
+      "recipient": "interaction",
+      "replay_gain": -0.05044868689882381,
+      "retained_prefix": false,
+      "sender": "transform",
+      "step1_gain": 0.062154033690683286
+    },
+    {
+      "arm": "d1",
+      "control": 0.2986676917165661,
+      "delta_U": -0.0009183566875012872,
+      "gain": -0.0006649476180773384,
+      "message": 0.29933263933464344,
+      "midpoint_gain": -0.0013616271916508105,
+      "mse_reduction": -0.0009122268843818615,
+      "noisy_control": 0.7302932539613983,
+      "noisy_message": 0.7312054808457802,
+      "recipient": "sparse-linear",
+      "replay_gain": -0.0020583067652242826,
+      "retained_prefix": false,
+      "sender": "transform",
+      "step1_gain": -0.0006649476180773384
+    },
+    {
+      "arm": "d2",
+      "control": 0.2986676917165661,
+      "delta_U": 0.0005858772937934464,
+      "gain": 0.0009965173821211426,
+      "message": 0.29767117433444495,
+      "midpoint_gain": 0.0002998378085476705,
+      "mse_reduction": 0.0005819667081657931,
+      "noisy_control": 0.7302932539613983,
+      "noisy_message": 0.7297112872532325,
+      "recipient": "sparse-linear",
+      "replay_gain": -0.0003968417650258016,
+      "retained_prefix": false,
+      "sender": "interaction",
+      "step1_gain": 0.0009965173821211426
+    },
+    {
+      "arm": "d1",
+      "control": 0.024921280248326096,
+      "delta_U": -0.13262588430714695,
+      "gain": -0.13132201557015008,
+      "message": 0.15624329581847618,
+      "midpoint_gain": -0.1002429299908156,
+      "mse_reduction": -0.13174063942309366,
+      "noisy_control": 0.4537379181206128,
+      "noisy_message": 0.5854785575437065,
+      "recipient": "transform",
+      "replay_gain": -0.06916384441148113,
+      "retained_prefix": false,
+      "sender": "interaction",
+      "step1_gain": -0.13132201557015008
+    }
+  ],
+  "cost": {
+    "cached_tokens": 21760,
+    "distinct_predictions": 23,
+    "distinct_sources": 23,
+    "exploration_errors": [
+      [
+        "sparse-linear",
+        "prefix"
+      ]
+    ],
+    "explorations": 23,
+    "fit_predict_s": 6.86074691824615,
+    "input_tokens": 746958,
+    "jobs": 23,
+    "output_tokens": 99691,
+    "seconds": 2220.8739021231886,
+    "submission_errors": [],
+    "turns": 46,
+    "usd": 0
+  },
+  "counts": {
+    "forks": 18,
+    "prefix": 5
+  },
+  "equal_recipient_gain": -0.00600413254058923,
+  "leave_recipient_out": {
+    "black-box": -0.048105196591376465,
+    "generalist": 0.038153570651068384,
+    "interaction": -0.007575339602444111,
+    "sparse-linear": 0.0014658477849217842,
+    "transform": 0.020064096006246368
+  },
+  "overall": {
+    "control": 0.17420869739296724,
+    "delta_U": 0.00422866456655191,
+    "gain": 0.0011408320591968137,
+    "helped": 4,
+    "hurt": 4,
+    "message": 0.17306786533377042,
+    "midpoint_gain": -0.02167796865468497,
+    "mse_reduction": 0.004200439279357995,
+    "n": 8,
+    "noisy_control": 0.6051801782363878,
+    "noisy_message": 0.6009797389570298,
+    "reduction_pct": 0.6548651567168362,
+    "replay_gain": -0.04449676936856675,
+    "step1_gain": 0.0011632225093356815,
+    "tied": 0
+  },
+  "rms_replay": 0.09939571155103152,
+  "run": "dev00-codex-20261230-v1"
+}

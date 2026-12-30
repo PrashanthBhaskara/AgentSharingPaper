@@ -1,0 +1,63 @@
+{
+  "name": "open-20261230-v3",
+  "tasks": {
+    "dev_01": {
+      "fingerprint": "b6db9459c6d0df7e051eb1880f86526936ff3ef13f1d61c36c3ab795237adb5d",
+      "train": "5929736059811b5b936d58e55cd3777d2e1ef151d8d16a06e51adf6464094f7f",
+      "origin": "bridge-20261230-dev_01-v2"
+    },
+    "dev_02": {
+      "fingerprint": "02ea6b2ebc274d96c726200a536eb721a0e41d0d069865e4e6f2af79689a57d6",
+      "train": "0f4d99ed38c3ae232f807fc4c2a22e63da7154fa494508d91bf7830ded1043e5",
+      "origin": "bridge-20261230-dev_02-v2"
+    },
+    "dev_03": {
+      "fingerprint": "3d48d128e7369d58a449f6fb1ac14b3bc8aa343ded7ab84d07c742066f497c52",
+      "train": "4c419342f9f78bebafb83df7bcb94aa0f56a2138107a4ddeb2d98a6d140ae374",
+      "origin": "bridge-20261230-dev_03-v2"
+    }
+  },
+  "protocol": "native_bank balanced factorial, 5 checkpoint roles per task, ordered interleaved assignments. Prefix gpt-6.3-astra medium. gpt-6-luna and gpt-6.3-astra receivers each low and high. Two independent draws per arm. Max 15 prefix and 312 continuation jobs, 2 turns per job. Never resample a completion. One role-specific exploration and submission each. No extras, no API keys, zero spending. Recheck included usage each batch; stop at 20% weekly use or changed credit balance.",
+  "primary": "Task-equal mean of risk(silence) minus risk(one eligible peer), equal weighting over models, efforts, roles and repeats then over available donors per combination. Zero if abstain. Keep prefix unless valid fresh submission improves validation or prefix invalid. Report raw next-attempt gains, model x effort, draw sensitivity and silent replay RMS. Three independent task draws, development only, no confirmation. No score-dependent stopping.",
+  "baseline": "dev00-codex-20261230-v1",
+  "created": "2026-12-30 20:59:24 UTC",
+  "campaign_dir": "runs/dhruv_v2/open-20261230-v3",
+  "cli": "Codex CLI 0.180.0-alpha.5.1, ChatGPT login",
+  "reference_rates": {
+    "unit": "Standard credits per million tokens, solely a resource comparison",
+    "url": "https://help.openai.com/en/articles/12642688-chatgpt-rate-card-for-plus-pro-and-business",
+    "read": "2026-12-30",
+    "order": [
+      "uncached",
+      "cached",
+      "output"
+    ],
+    "gpt-6-luna": [
+      2.5,
+      0.25,
+      12.5
+    ],
+    "gpt-6.3-astra": [
+      200,
+      10,
+      1000
+    ]
+  },
+  "queue": "Initial 15 prefixes and 30 continuations used up to 15 workers. After transient throttling the remaining workers were paced with maximum concurrency 10. Same prompt, model, budget, collection and grading.",
+  "message_review": {
+    "reviewed_at": "2026-12-30 21:05:15 UTC",
+    "scope": "Exploratory. Inspected the assigned packets and pre-delivery notebook and code before examining any continuation scores. Feature duplicates use exact form and feature set excluding method. Also check bundled lists and explicit model terms. Methods require separate reading.",
+    "features": {
+      "dev_01/interaction/black-box": "Code includes (32,57) among the four initial product terms.",
+      "dev_01/interaction/transform": "Code explicitly constructs (32,57) in the design matrix.",
+      "dev_02/interaction/transform": "Code explicitly constructs (40,69) in the design matrix.",
+      "dev_02/interaction/black-box": "All products are screened adaptively. The selected set is not in the notebook. The validation predictions correlate with this product. Specific inclusion is uncertain."
+    },
+    "methods": {
+      "dev_03/interaction/generalist": "Already reports that quadratic Lasso improved accuracy.",
+      "dev_03/interaction/black-box": "Prior method claim concerns boosting.",
+      "dev_03/interaction/transform": "Prior method claim concerns quadratic ridge.",
+      "dev_03/interaction/sparse-linear": "No matching supported quadratic Lasso claim."
+    }
+  }
+}

@@ -1,0 +1,145 @@
+{
+  "billing_evidence": "ChatGPT login, no API keys. Equal purchased credit balance before dispatch and after collection. No billing statement queried.",
+  "client_version": "0.180.0-alpha.5.1",
+  "completed_turns": 496,
+  "duplicated_completions": 0,
+  "last_check": {
+    "epoch": 1798656569,
+    "label": "after collection",
+    "ok": true,
+    "pct": 4,
+    "stamp": "2026-12-30 18:49:29 UTC",
+    "unchanged": true
+  },
+  "launches": [
+    {
+      "at": "2026-12-30T18:29:10+00:00",
+      "credit_balance_unchanged": true,
+      "from_inclusive": 0,
+      "to_exclusive": 8,
+      "weekly_used_pct": 2
+    },
+    {
+      "at": "2026-12-30T18:29:26+00:00",
+      "credit_balance_unchanged": true,
+      "from_inclusive": 8,
+      "to_exclusive": 32,
+      "weekly_used_pct": 2
+    },
+    {
+      "at": "2026-12-30T18:30:05+00:00",
+      "credit_balance_unchanged": true,
+      "from_inclusive": 32,
+      "to_exclusive": 48,
+      "weekly_used_pct": 2
+    },
+    {
+      "at": "2026-12-30T18:30:32+00:00",
+      "credit_balance_unchanged": true,
+      "from_inclusive": 48,
+      "to_exclusive": 80,
+      "weekly_used_pct": 2
+    },
+    {
+      "at": "2026-12-30T18:32:23+00:00",
+      "credit_balance_unchanged": true,
+      "from_inclusive": 80,
+      "to_exclusive": 112,
+      "weekly_used_pct": 3
+    },
+    {
+      "at": "2026-12-30T18:31:07+00:00",
+      "credit_balance_unchanged": true,
+      "from_inclusive": 112,
+      "to_exclusive": 144,
+      "weekly_used_pct": 2
+    },
+    {
+      "at": "2026-12-30T18:33:03+00:00",
+      "credit_balance_unchanged": true,
+      "from_inclusive": 144,
+      "to_exclusive": 176,
+      "weekly_used_pct": 3
+    },
+    {
+      "at": "2026-12-30T18:34:27+00:00",
+      "credit_balance_unchanged": true,
+      "from_inclusive": 176,
+      "to_exclusive": 208,
+      "weekly_used_pct": 3
+    },
+    {
+      "at": "2026-12-30T18:35:07+00:00",
+      "credit_balance_unchanged": true,
+      "from_inclusive": 208,
+      "to_exclusive": 240,
+      "weekly_used_pct": 3
+    },
+    {
+      "at": "2026-12-30T18:36:21+00:00",
+      "credit_balance_unchanged": true,
+      "from_inclusive": 240,
+      "to_exclusive": 272,
+      "weekly_used_pct": 3
+    },
+    {
+      "at": "2026-12-30T18:36:55+00:00",
+      "credit_balance_unchanged": true,
+      "from_inclusive": 272,
+      "to_exclusive": 304,
+      "weekly_used_pct": 3
+    },
+    {
+      "at": "2026-12-30T18:38:49+00:00",
+      "credit_balance_unchanged": true,
+      "from_inclusive": 304,
+      "to_exclusive": 336,
+      "weekly_used_pct": 3
+    },
+    {
+      "at": "2026-12-30T18:38:59+00:00",
+      "credit_balance_unchanged": true,
+      "from_inclusive": 336,
+      "to_exclusive": 368,
+      "weekly_used_pct": 3
+    },
+    {
+      "at": "2026-12-30T18:40:39+00:00",
+      "credit_balance_unchanged": true,
+      "from_inclusive": 368,
+      "to_exclusive": 400,
+      "weekly_used_pct": 3
+    },
+    {
+      "at": "2026-12-30T18:43:00+00:00",
+      "credit_balance_unchanged": true,
+      "from_inclusive": 400,
+      "to_exclusive": 432,
+      "weekly_used_pct": 4
+    },
+    {
+      "at": "2026-12-30T18:45:20+00:00",
+      "credit_balance_unchanged": true,
+      "from_inclusive": 432,
+      "to_exclusive": 464,
+      "weekly_used_pct": 4
+    },
+    {
+      "at": "2026-12-30T18:47:21+00:00",
+      "credit_balance_unchanged": true,
+      "from_inclusive": 464,
+      "to_exclusive": 496,
+      "weekly_used_pct": 4
+    }
+  ],
+  "raw_run": "runs/dhruv_v2/sharing-20261230-b48-v1",
+  "reconnected_429": 41,
+  "reconnected_jobs": 41,
+  "responses": 496,
+  "source_head": "6aa86dfd7fc126e4240293c7bc05808c2b19bba0",
+  "starts": 496,
+  "statuses": {
+    "ok": 496
+  },
+  "unexpected_tool_events": 0
+}

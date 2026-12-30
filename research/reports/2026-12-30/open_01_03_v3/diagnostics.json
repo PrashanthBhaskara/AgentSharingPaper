@@ -1,0 +1,39 @@
+{
+  "absolute_risk_gain_before_validation": -0.014824393437322059,
+  "continuation_code_equal_prefix": {
+    "gpt-6-luna/high": 5,
+    "gpt-6-luna/low": 12
+  },
+  "gain_fraction_excluding_dev_01": 0.0001477858022993857,
+  "matched_pairs": 192,
+  "mean_gain": 0.0014544036658760509,
+  "median_new_submission_error": {
+    "message": 0.30188490485694514,
+    "silent": 0.30206667460179415
+  },
+  "reference_t_interval": [
+    -0.005045131361234313,
+    0.007953938692986414
+  ],
+  "relative_pct_before_validation": -4.799550191894265,
+  "same_code_in_two_draws": 1,
+  "sign_p_two_sided": 1,
+  "task_gains": {
+    "dev_01": 0.0042732890580605195,
+    "dev_02": -0.000896336543349311,
+    "dev_03": 0.0009862584829169441
+  },
+  "task_share_of_net_gain": {
+    "dev_01": 0.9793908798780268,
+    "dev_02": -0.20543048315485102,
+    "dev_03": 0.2260396032768242
+  },
+  "ties": 106,
+  "ties_both_keep_prefix": 105,
+  "unique_jobs": 327,
+  "unique_model_files": 306,
+  "unselected_risk_above_one": [
+    "0ade745550d341d0840878b7da3cea76",
+    "8e24a34e5ab84cfb97eadb117ef162f7"
+  ]
+}

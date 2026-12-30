@@ -1,0 +1,1299 @@
+{
+  "checkpoint_setting_signs": {
+    "helped": 25,
+    "hurt": 13,
+    "n": 60,
+    "tied": 22
+  },
+  "contrasts": {
+    "astra_error_advantage": 0.009549588940918258,
+    "astra_minus_luna_gain": 0.00305490765175348,
+    "effort_gain_by_model": {
+      "gpt-6-luna": 0.00019807709677471808,
+      "gpt-6.3-astra": -0.0020310822180757415
+    },
+    "high_effort_error_advantage": {
+      "gpt-6-luna": 0.00015488938947177955,
+      "gpt-6.3-astra": 0.0017049597181828524
+    },
+    "high_minus_low_gain": -0.0009165025606505117,
+    "interaction_gain": -0.0022291593148504596
+  },
+  "contrasts_by_task": {
+    "dev_01": {
+      "astra_error_advantage": 0.01137870878665545,
+      "astra_minus_luna_gain": 0.00932670173654604,
+      "effort_gain_by_model": {
+        "gpt-6-luna": 0.000819869821434227,
+        "gpt-6.3-astra": -0.010543994375026289
+      },
+      "high_effort_error_advantage": {
+        "gpt-6-luna": 0.00040993491071716903,
+        "gpt-6.3-astra": -0.0005512921937572135
+      },
+      "high_minus_low_gain": -0.004862062276796031,
+      "interaction_gain": -0.011363864196460516
+    },
+    "dev_02": {
+      "astra_error_advantage": 0.013560767952857822,
+      "astra_minus_luna_gain": -0.0022806588372710768,
+      "effort_gain_by_model": {
+        "gpt-6-luna": 0.0005582888691231247,
+        "gpt-6.3-astra": 0.011725310581587656
+      },
+      "high_effort_error_advantage": {
+        "gpt-6-luna": 0.00027914443456156235,
+        "gpt-6.3-astra": 0.011151340121035358
+      },
+      "high_minus_low_gain": 0.00614179972535539,
+      "interaction_gain": 0.011167021712464531
+    },
+    "dev_03": {
+      "astra_error_advantage": 0.003709290083241501,
+      "astra_minus_luna_gain": 0.0021186800559856167,
+      "effort_gain_by_model": {
+        "gpt-6-luna": -0.000783927400233364,
+        "gpt-6.3-astra": -0.0072745628607885915
+      },
+      "high_effort_error_advantage": {
+        "gpt-6-luna": -0.00022441117686333723,
+        "gpt-6.3-astra": -0.005485168772729643
+      },
+      "high_minus_low_gain": -0.004029245130510978,
+      "interaction_gain": -0.0064906354605552274
+    }
+  },
+  "contribution": {
+    "classification": {
+      "bundled in note": {
+        "contribution": -0.0006774916563628336,
+        "mean_gain": -0.003387458281814168,
+        "weight": 0.2
+      },
+      "different method claim": {
+        "contribution": 0.0004676903095998638,
+        "mean_gain": 0.0035076773219989785,
+        "weight": 0.13333333333333333
+      },
+      "explicit in code": {
+        "contribution": 0.0004781969496972489,
+        "mean_gain": 0.002869181698183494,
+        "weight": 0.16666666666666666
+      },
+      "same feature set": {
+        "contribution": 0.0010912795161656112,
+        "mean_gain": 0.002518337344997564,
+        "weight": 0.43333333333333335
+      },
+      "same method": {
+        "contribution": -1.993677514392662e-05,
+        "mean_gain": -0.0005981032543177986,
+        "weight": 0.03333333333333333
+      },
+      "screened in code": {
+        "contribution": 0.00011466532192008702,
+        "mean_gain": 0.0034399596576026106,
+        "weight": 0.03333333333333333
+      }
+    },
+    "dev_01": {
+      "interaction": {
+        "contribution": 0.0003467233825749033,
+        "mean_gain": 0.00208034029544942,
+        "weight": 0.16666666666666666
+      },
+      "transform": {
+        "contribution": 0.0010777063034452699,
+        "mean_gain": 0.00646623782067162,
+        "weight": 0.16666666666666666
+      }
+    },
+    "dev_02": {
+      "interaction": {
+        "contribution": 0.0002661407385499595,
+        "mean_gain": 0.0015968444312997572,
+        "weight": 0.16666666666666666
+      },
+      "transform": {
+        "contribution": -0.0005649195863330631,
+        "mean_gain": -0.003389517517998379,
+        "weight": 0.16666666666666666
+      }
+    },
+    "dev_03": {
+      "interaction": {
+        "contribution": 0.0004477535344559372,
+        "mean_gain": 0.0026865212067356233,
+        "weight": 0.16666666666666666
+      },
+      "transform": {
+        "contribution": -0.0001190007068169558,
+        "mean_gain": -0.0007140042409017348,
+        "weight": 0.16666666666666666
+      }
+    },
+    "sender": {
+      "interaction": {
+        "contribution": 0.0010606176555808,
+        "mean_gain": 0.0021212353111616,
+        "weight": 0.5
+      },
+      "transform": {
+        "contribution": 0.00039378601029525095,
+        "mean_gain": 0.0007875720205905019,
+        "weight": 0.5
+      }
+    },
+    "task": {
+      "dev_01": {
+        "contribution": 0.0014244296860201732,
+        "mean_gain": 0.00427328905806052,
+        "weight": 0.3333333333333333
+      },
+      "dev_02": {
+        "contribution": -0.0002987788477831037,
+        "mean_gain": -0.000896336543349311,
+        "weight": 0.3333333333333333
+      },
+      "dev_03": {
+        "contribution": 0.0003287528276389814,
+        "mean_gain": 0.0009862584829169443,
+        "weight": 0.3333333333333333
+      }
+    }
+  },
+  "donors_and_content": {
+    "classification": {
+      "bundled in note": {
+        "better_both": 0,
+        "edge_weighted_gain": -0.0026189907045925205,
+        "helped": 9,
+        "hurt": 8,
+        "mean_two_draw_signs": {
+          "helped": 5,
+          "hurt": 5,
+          "n": 16,
+          "tied": 6
+        },
+        "n": 32,
+        "rms_replay_shared": 0.04056248009428338,
+        "tied": 15,
+        "worse_both": 0
+      },
+      "different method claim": {
+        "better_both": 0,
+        "edge_weighted_gain": 0.004650619481764866,
+        "helped": 4,
+        "hurt": 2,
+        "mean_two_draw_signs": {
+          "helped": 4,
+          "hurt": 2,
+          "n": 12,
+          "tied": 6
+        },
+        "n": 24,
+        "rms_replay_shared": 0.03489905477860933,
+        "tied": 18,
+        "worse_both": 0
+      },
+      "explicit in code": {
+        "better_both": 3,
+        "edge_weighted_gain": 0.004440542560582592,
+        "helped": 8,
+        "hurt": 4,
+        "mean_two_draw_signs": {
+          "helped": 5,
+          "hurt": 2,
+          "n": 12,
+          "tied": 5
+        },
+        "n": 24,
+        "rms_replay_shared": 0.03690517115461643,
+        "tied": 12,
+        "worse_both": 0
+      },
+      "same feature set": {
+        "better_both": 4,
+        "edge_weighted_gain": 0.0013810199718281733,
+        "helped": 20,
+        "hurt": 22,
+        "mean_two_draw_signs": {
+          "helped": 13,
+          "hurt": 13,
+          "n": 48,
+          "tied": 22
+        },
+        "n": 96,
+        "rms_replay_shared": 0.019439626398296796,
+        "tied": 54,
+        "worse_both": 5
+      },
+      "same method": {
+        "better_both": 0,
+        "edge_weighted_gain": -0.0005981032543177986,
+        "helped": 2,
+        "hurt": 2,
+        "mean_two_draw_signs": {
+          "helped": 1,
+          "hurt": 2,
+          "n": 4,
+          "tied": 1
+        },
+        "n": 8,
+        "rms_replay_shared": 0.001071426530204164,
+        "tied": 4,
+        "worse_both": 0
+      },
+      "screened in code": {
+        "better_both": 1,
+        "edge_weighted_gain": 0.0034399596576026106,
+        "helped": 2,
+        "hurt": 3,
+        "mean_two_draw_signs": {
+          "helped": 1,
+          "hurt": 2,
+          "n": 4,
+          "tied": 1
+        },
+        "n": 8,
+        "rms_replay_shared": 0.009754219749713777,
+        "tied": 3,
+        "worse_both": 1
+      }
+    },
+    "sender": {
+      "interaction": {
+        "better_both": 5,
+        "edge_weighted_gain": 0.0025596165012960826,
+        "helped": 23,
+        "hurt": 18,
+        "mean_two_draw_signs": {
+          "helped": 15,
+          "hurt": 13,
+          "n": 48,
+          "tied": 20
+        },
+        "n": 96,
+        "rms_replay_shared": 0.02561181530137406,
+        "tied": 55,
+        "worse_both": 2
+      },
+      "transform": {
+        "better_both": 3,
+        "edge_weighted_gain": 0.00045801844652851596,
+        "helped": 22,
+        "hurt": 23,
+        "mean_two_draw_signs": {
+          "helped": 14,
+          "hurt": 13,
+          "n": 48,
+          "tied": 21
+        },
+        "n": 96,
+        "rms_replay_shared": 0.030387177762162976,
+        "tied": 51,
+        "worse_both": 4
+      }
+    },
+    "setting": {
+      "gpt-6-luna/high": {
+        "better_both": 1,
+        "edge_weighted_gain": 1.8358593382909506e-05,
+        "helped": 10,
+        "hurt": 4,
+        "mean_two_draw_signs": {
+          "helped": 8,
+          "hurt": 3,
+          "n": 24,
+          "tied": 13
+        },
+        "n": 48,
+        "rms_replay_shared": 0.002318321267398123,
+        "tied": 34,
+        "worse_both": 1
+      },
+      "gpt-6-luna/low": {
+        "better_both": 0,
+        "edge_weighted_gain": -4.613444848123108e-05,
+        "helped": 5,
+        "hurt": 3,
+        "mean_two_draw_signs": {
+          "helped": 5,
+          "hurt": 2,
+          "n": 24,
+          "tied": 17
+        },
+        "n": 48,
+        "rms_replay_shared": 0.0021111949427038905,
+        "tied": 40,
+        "worse_both": 0
+      },
+      "gpt-6.3-astra/high": {
+        "better_both": 2,
+        "edge_weighted_gain": 0.002456363828840496,
+        "helped": 13,
+        "hurt": 17,
+        "mean_two_draw_signs": {
+          "helped": 7,
+          "hurt": 10,
+          "n": 24,
+          "tied": 7
+        },
+        "n": 48,
+        "rms_replay_shared": 0.04226309282952225,
+        "tied": 18,
+        "worse_both": 1
+      },
+      "gpt-6.3-astra/low": {
+        "better_both": 5,
+        "edge_weighted_gain": 0.003606681921907023,
+        "helped": 17,
+        "hurt": 17,
+        "mean_two_draw_signs": {
+          "helped": 9,
+          "hurt": 11,
+          "n": 24,
+          "tied": 4
+        },
+        "n": 48,
+        "rms_replay_shared": 0.03691463852809881,
+        "tied": 14,
+        "worse_both": 4
+      }
+    },
+    "task": {
+      "dev_01": {
+        "better_both": 3,
+        "edge_weighted_gain": 0.0033936997971906555,
+        "helped": 16,
+        "hurt": 18,
+        "mean_two_draw_signs": {
+          "helped": 11,
+          "hurt": 11,
+          "n": 32,
+          "tied": 10
+        },
+        "n": 64,
+        "rms_replay_shared": 0.032765121499398954,
+        "tied": 30,
+        "worse_both": 3
+      },
+      "dev_02": {
+        "better_both": 5,
+        "edge_weighted_gain": -0.0001571679111196495,
+        "helped": 18,
+        "hurt": 12,
+        "mean_two_draw_signs": {
+          "helped": 9,
+          "hurt": 7,
+          "n": 32,
+          "tied": 16
+        },
+        "n": 64,
+        "rms_replay_shared": 0.028873688935631206,
+        "tied": 34,
+        "worse_both": 2
+      },
+      "dev_03": {
+        "better_both": 0,
+        "edge_weighted_gain": 0.0012899205356658918,
+        "helped": 11,
+        "hurt": 11,
+        "mean_two_draw_signs": {
+          "helped": 9,
+          "hurt": 8,
+          "n": 32,
+          "tied": 15
+        },
+        "n": 64,
+        "rms_replay_shared": 0.021488959571126714,
+        "tied": 42,
+        "worse_both": 1
+      }
+    }
+  },
+  "effort": {
+    "high": {
+      "attempt_gain": 0.004402693609049546,
+      "by_draw": [
+        0.0018647691816152112,
+        0.00012753558948636057
+      ],
+      "gain": 0.0009961523855507859,
+      "leave_one_task_out": {
+        "dev_01": 0.0005730996184949155,
+        "dev_02": 0.00040694691866194344,
+        "dev_03": 0.002008410619495443
+      },
+      "midpoint_risk": 0.3003415876138845,
+      "noisy_gain": 0.0008821083934242857,
+      "relative_pct": 0.33112401900268756,
+      "shared_U": 0.694919714829518,
+      "shared_attempt_risk": 0.3008111656997237,
+      "shared_risk": 0.2998435114211091,
+      "shared_test_mse": 0.7288840772320117,
+      "silent_U": 0.694009209736384,
+      "silent_attempt_risk": 0.30521385930877326,
+      "silent_risk": 0.3008396638066599,
+      "silent_test_mse": 0.7297661856254359,
+      "task_gain": {
+        "dev_01": 0.001842257919662471,
+        "dev_02": 0.0021745633193284153,
+        "dev_03": -0.0010283640823385842
+      },
+      "task_sd": 0.0017611379605891662,
+      "task_signs": {
+        "helped": 2,
+        "hurt": 1,
+        "n": 3,
+        "tied": 0
+      },
+      "utility_gain": 0.0009105050931339509
+    },
+    "low": {
+      "attempt_gain": -0.03405148048369361,
+      "by_draw": [
+        0.001111522038231394,
+        0.0027137878541712013
+      ],
+      "gain": 0.0019126549462012976,
+      "leave_one_task_out": {
+        "dev_01": -0.00048317767892730457,
+        "dev_02": 0.004852600622315489,
+        "dev_03": 0.0013685418952157635
+      },
+      "midpoint_risk": 0.30127151216771175,
+      "noisy_gain": 0.0021014859246235584,
+      "relative_pct": 0.6328520061138059,
+      "shared_U": 0.6948150522903184,
+      "shared_attempt_risk": 0.3465785695812224,
+      "shared_risk": 0.3003151846946111,
+      "shared_test_mse": 0.7290997260513289,
+      "silent_U": 0.6925378210801212,
+      "silent_attempt_risk": 0.3125270890975288,
+      "silent_risk": 0.3022278396408124,
+      "silent_test_mse": 0.7312012119759524,
+      "task_gain": {
+        "dev_01": 0.0067043201964585575,
+        "dev_02": -0.00396723640602703,
+        "dev_03": 0.0030008810481724213
+      },
+      "task_sd": 0.005418367569367351,
+      "task_signs": {
+        "helped": 2,
+        "hurt": 1,
+        "n": 3,
+        "tied": 0
+      },
+      "utility_gain": 0.0022772312101971837
+    }
+  },
+  "gate": {
+    "dev_00": {
+      "passes": true,
+      "recipients_above_noise": 5,
+      "silent_replay_rms": 0.09939571155103152,
+      "unique_senders": 2
+    },
+    "dev_01": {
+      "passes": true,
+      "recipients_above_noise": 5,
+      "silent_replay_rms": 0.004534652776774007,
+      "unique_senders": 2
+    },
+    "dev_02": {
+      "passes": true,
+      "recipients_above_noise": 5,
+      "silent_replay_rms": 0.03908685210580014,
+      "unique_senders": 2
+    },
+    "dev_03": {
+      "passes": true,
+      "recipients_above_noise": 5,
+      "silent_replay_rms": 0.005228071216001034,
+      "unique_senders": 2
+    }
+  },
+  "leave_one_role_out": {
+    "black-box": 0.0006063800238887418,
+    "generalist": 0.0018963801910294453,
+    "interaction": 0.0012915580031354068,
+    "sparse-linear": 0.0017516231666374615,
+    "transform": 0.0017260769446891255
+  },
+  "model": {
+    "gpt-6-luna": {
+      "attempt_gain": -0.033155106547122504,
+      "by_draw": [
+        -0.00011381083109335277,
+        -3.228948890804384e-05
+      ],
+      "gain": -7.30501600006983e-05,
+      "leave_one_task_out": {
+        "dev_01": 8.545566510514968e-05,
+        "dev_02": -0.0002315716776442045,
+        "dev_03": -7.303446746315112e-05
+      },
+      "midpoint_risk": 0.3055813443612573,
+      "noisy_gain": -5.936423315267003e-05,
+      "relative_pct": -0.023908165149890803,
+      "shared_U": 0.6892404543424767,
+      "shared_attempt_risk": 0.3530735798522483,
+      "shared_risk": 0.30561786944125763,
+      "shared_test_mse": 0.7344772947270077,
+      "silent_U": 0.6893069566467183,
+      "silent_attempt_risk": 0.3199184733051258,
+      "silent_risk": 0.30554481928125693,
+      "silent_test_mse": 0.7344179304938551,
+      "task_gain": {
+        "dev_01": -0.0003900618102125053,
+        "dev_02": 0.00024399287528620306,
+        "dev_03": -7.30815450759037e-05
+      },
+      "task_sd": 0.00031702734391450164,
+      "task_signs": {
+        "helped": 1,
+        "hurt": 2,
+        "n": 3,
+        "tied": 0
+      },
+      "utility_gain": -6.650230424154469e-05
+    },
+    "gpt-6.3-astra": {
+      "attempt_gain": 0.0035063196724783863,
+      "by_draw": [
+        0.0030901020509399024,
+        0.002873612932565661
+      ],
+      "gain": 0.002981857491752782,
+      "leave_one_task_out": {
+        "dev_01": 4.466274462433528e-06,
+        "dev_02": 0.005491119218621637,
+        "dev_03": 0.00344998698217433
+      },
+      "midpoint_risk": 0.296031755420339,
+      "noisy_gain": 0.003042958551200514,
+      "relative_pct": 1.0022286200157176,
+      "shared_U": 0.7004943127773596,
+      "shared_attempt_risk": 0.2943161554286979,
+      "shared_risk": 0.2945408266744626,
+      "shared_test_mse": 0.7235065085563328,
+      "silent_U": 0.6972400741697871,
+      "silent_attempt_risk": 0.29782247510117626,
+      "silent_risk": 0.29752268416621536,
+      "silent_test_mse": 0.7265494671075333,
+      "task_gain": {
+        "dev_01": 0.008936639926333534,
+        "dev_02": -0.0020366659619848737,
+        "dev_03": 0.0020455985109097408
+      },
+      "task_sd": 0.005546241627359723,
+      "task_signs": {
+        "helped": 2,
+        "hurt": 1,
+        "n": 3,
+        "tied": 0
+      },
+      "utility_gain": 0.0032542386075725682
+    }
+  },
+  "packet_comparisons": {
+    "better_both": 8,
+    "edge_weighted_gain": 0.0015088174739122991,
+    "helped": 45,
+    "hurt": 41,
+    "mean_two_draw_signs": {
+      "helped": 29,
+      "hurt": 26,
+      "n": 96,
+      "tied": 41
+    },
+    "n": 192,
+    "rms_replay_shared": 0.02810111790819887,
+    "tied": 106,
+    "worse_both": 6
+  },
+  "packet_counts": {
+    "bundled in note": 4,
+    "different method claim": 3,
+    "explicit in code": 3,
+    "same feature set": 12,
+    "same method": 1,
+    "screened in code": 1
+  },
+  "primary": {
+    "attempt_gain": -0.014824393437322059,
+    "by_draw": [
+      0.0014881456099233303,
+      0.0014206617218288087
+    ],
+    "gain": 0.0014544036658760695,
+    "leave_one_task_out": {
+      "dev_01": 4.4960969783847116e-05,
+      "dev_02": 0.002629773770488758,
+      "dev_03": 0.0016884762573556589
+    },
+    "midpoint_risk": 0.30080654989079814,
+    "noisy_gain": 0.001491797159024033,
+    "relative_pct": 0.4823352800679466,
+    "shared_U": 0.6948673835599182,
+    "shared_attempt_risk": 0.32369486764047306,
+    "shared_risk": 0.3000793480578601,
+    "shared_test_mse": 0.7289919016416703,
+    "silent_U": 0.6932735154082527,
+    "silent_attempt_risk": 0.308870474203151,
+    "silent_risk": 0.30153375172373614,
+    "silent_test_mse": 0.7304836988006943,
+    "task_gain": {
+      "dev_01": 0.00427328905806057,
+      "dev_02": -0.0008963365433492521,
+      "dev_03": 0.0009862584829169463
+    },
+    "task_sd": 0.0026164149420407025,
+    "task_signs": {
+      "helped": 2,
+      "hurt": 1,
+      "n": 3,
+      "tied": 0
+    },
+    "utility_gain": 0.0015938681516655118
+  },
+  "roles": {
+    "black-box": {
+      "attempt_gain": -0.003540402974814949,
+      "by_draw": [
+        0.005241833596326573,
+        0.004451162871323799
+      ],
+      "gain": 0.004846498233825158,
+      "leave_one_task_out": {
+        "dev_01": 0.004469964037378288,
+        "dev_02": 0.006576005531001128,
+        "dev_03": 0.0034935251330960593
+      },
+      "midpoint_risk": 0.3046207574499832,
+      "noisy_gain": 0.005094147449633324,
+      "relative_pct": 1.578437660456092,
+      "shared_U": 0.6927903329137374,
+      "shared_attempt_risk": 0.3106126073640349,
+      "shared_risk": 0.3021975083330706,
+      "shared_test_mse": 0.731054728755313,
+      "silent_U": 0.6875769278542512,
+      "silent_attempt_risk": 0.30707220438921995,
+      "silent_risk": 0.30704400656689573,
+      "silent_test_mse": 0.7361488762049463,
+      "task_gain": {
+        "dev_01": 0.005599566626718899,
+        "dev_02": 0.0013874836394732193,
+        "dev_03": 0.007552444435283356
+      },
+      "task_sd": 0.003150717284484703,
+      "task_signs": {
+        "helped": 3,
+        "hurt": 0,
+        "n": 3,
+        "tied": 0
+      },
+      "utility_gain": 0.005213405059486198
+    },
+    "generalist": {
+      "attempt_gain": -0.004640064645958009,
+      "by_draw": [
+        -0.0006744909845620151,
+        4.748611508720302e-05
+      ],
+      "gain": -0.0003135024347374338,
+      "leave_one_task_out": {
+        "dev_01": -0.0006821681525917,
+        "dev_02": -0.0005717555729917168,
+        "dev_03": 0.0003134164213712265
+      },
+      "midpoint_risk": 0.3007768069214255,
+      "noisy_gain": -0.00028148541411776584,
+      "relative_pct": -0.10428526932549667,
+      "shared_U": 0.6937123980390848,
+      "shared_attempt_risk": 0.3140023169453628,
+      "shared_risk": 0.30093355813879424,
+      "shared_test_mse": 0.7300489391482129,
+      "silent_U": 0.6939864391324034,
+      "silent_attempt_risk": 0.3093622522994048,
+      "silent_risk": 0.3006200557040568,
+      "silent_test_mse": 0.7297674537340951,
+      "task_gain": {
+        "dev_01": 0.0004238290009712098,
+        "dev_02": 0.0002030038417712432,
+        "dev_03": -0.0015673401469546433
+      },
+      "task_sd": 0.001091454393993426,
+      "task_signs": {
+        "helped": 2,
+        "hurt": 1,
+        "n": 3,
+        "tied": 0
+      },
+      "utility_gain": -0.00027404109331863324
+    },
+    "interaction": {
+      "attempt_gain": -0.029803801385420436,
+      "by_draw": [
+        0.0026635983669180407,
+        0.0015479742667588448
+      ],
+      "gain": 0.0021057863168384428,
+      "leave_one_task_out": {
+        "dev_01": -0.004924393436257474,
+        "dev_02": 0.007815257762085637,
+        "dev_03": 0.0034264946246871653
+      },
+      "midpoint_risk": 0.2959780580270536,
+      "noisy_gain": 0.002128240113103419,
+      "relative_pct": 0.7089450807850466,
+      "shared_U": 0.6999503504517537,
+      "shared_attempt_risk": 0.3434009654999741,
+      "shared_risk": 0.2949251648686344,
+      "shared_test_mse": 0.7239752701411608,
+      "silent_U": 0.6974155971621188,
+      "silent_attempt_risk": 0.3135971641145537,
+      "silent_risk": 0.29703095118547285,
+      "silent_test_mse": 0.7261035102542642,
+      "task_gain": {
+        "dev_01": 0.016166145823030276,
+        "dev_02": -0.009313156573655945,
+        "dev_03": -0.0005356302988590023
+      },
+      "task_sd": 0.012943396925023467,
+      "task_signs": {
+        "helped": 1,
+        "hurt": 2,
+        "n": 3,
+        "tied": 0
+      },
+      "utility_gain": 0.002534753289634928
+    },
+    "sparse-linear": {
+      "attempt_gain": -0.0011387640758621087,
+      "by_draw": [
+        -0.0007019726906905555,
+        0.0012330240163513362
+      ],
+      "gain": 0.00026552566283039036,
+      "leave_one_task_out": {
+        "dev_01": 0.0005184097644792829,
+        "dev_02": -0.0004186374790268177,
+        "dev_03": 0.0006968047030387059
+      },
+      "midpoint_risk": 0.3048799311723408,
+      "noisy_gain": 0.00013178229098187444,
+      "relative_pct": 0.0870539712118082,
+      "shared_U": 0.6904897572363669,
+      "shared_attempt_risk": 0.3058130966803429,
+      "shared_risk": 0.3047471683409256,
+      "shared_test_mse": 0.7333172967420035,
+      "silent_U": 0.690368926159397,
+      "silent_attempt_risk": 0.3046743326044808,
+      "silent_risk": 0.30501269400375597,
+      "silent_test_mse": 0.7334490790329854,
+      "task_gain": {
+        "dev_01": -0.00024024254046739468,
+        "dev_02": 0.0016338519465448065,
+        "dev_03": -0.0005970324175862407
+      },
+      "task_sd": 0.0011983581969225224,
+      "task_signs": {
+        "helped": 1,
+        "hurt": 2,
+        "n": 3,
+        "tied": 0
+      },
+      "utility_gain": 0.00012083107696980733
+    },
+    "transform": {
+      "attempt_gain": -0.034998934104554846,
+      "by_draw": [
+        0.0009117597616243867,
+        -0.00017633866037702894
+      ],
+      "gain": 0.00036771055062367886,
+      "leave_one_task_out": {
+        "dev_01": 0.0008429926359106443,
+        "dev_02": -0.0002520013886244954,
+        "dev_03": 0.0005121404045848321
+      },
+      "midpoint_risk": 0.2977771958831876,
+      "noisy_gain": 0.000386301355519314,
+      "relative_pct": 0.12340893187011762,
+      "shared_U": 0.697394079158648,
+      "shared_attempt_risk": 0.3446453517126507,
+      "shared_risk": 0.29759334060787573,
+      "shared_test_mse": 0.7265632734216609,
+      "silent_U": 0.6970196867330928,
+      "silent_attempt_risk": 0.30964641760809586,
+      "silent_risk": 0.2979610511584994,
+      "silent_test_mse": 0.7269495747771803,
+      "task_gain": {
+        "dev_01": -0.0005828536199503076,
+        "dev_02": 0.0016071344291199718,
+        "dev_03": 7.885084270131681e-05
+      },
+      "task_sd": 0.0011232060638695816,
+      "task_signs": {
+        "helped": 2,
+        "hurt": 1,
+        "n": 3,
+        "tied": 0
+      },
+      "utility_gain": 0.00037439242555525887
+    }
+  },
+  "settings": {
+    "gpt-6-luna/high": {
+      "attempt_gain": 0.005285096693897595,
+      "by_draw": [
+        -0.0001101815367669512,
+        0.00016215831354016164
+      ],
+      "controlled_gain": 0.0684289217888872,
+      "gain": 2.5988388386688488e-05,
+      "leave_one_task_out": {
+        "dev_01": 2.90460323276176e-05,
+        "dev_02": -0.000222586072343961,
+        "dev_03": 0.0002715052051761868
+      },
+      "midpoint_risk": 0.30550389966652136,
+      "noisy_gain": -6.844515290871378e-06,
+      "relative_pct": 0.008506367048408328,
+      "shared_U": 0.6892902868956196,
+      "shared_attempt_risk": 0.30848109490646913,
+      "shared_risk": 0.30549090547232804,
+      "shared_test_mse": 0.7344328782491976,
+      "silent_U": 0.689298836765803,
+      "silent_attempt_risk": 0.31376619160036673,
+      "silent_risk": 0.30551689386071473,
+      "silent_test_mse": 0.7344260337339067,
+      "task_gain": {
+        "dev_01": 1.987310050460822e-05,
+        "dev_02": 0.0005231373098477654,
+        "dev_03": -0.0004650452451925302
+      },
+      "task_sd": 0.0004941196596786061,
+      "task_signs": {
+        "helped": 2,
+        "hurt": 1,
+        "n": 3,
+        "tied": 0
+      },
+      "usage": {
+        "average_units": 0.0843226858974359,
+        "cached_tokens": 992128,
+        "completed_turns": 156,
+        "failed_explorations": 4,
+        "input_tokens": 2352818,
+        "jobs": 78,
+        "jobs_with_retry": 0,
+        "median_seconds": 60.79713897907641,
+        "output_tokens": 234193,
+        "reasoning_tokens": 67369,
+        "reconnects": 0,
+        "reference_units": 6.5771695,
+        "retained": 60,
+        "seconds": 4808.7130020887125,
+        "status": {
+          "ok": 78
+        },
+        "throttles": 0
+      },
+      "utility_gain": -8.549870183394148e-06
+    },
+    "gpt-6-luna/low": {
+      "attempt_gain": -0.07159530978814271,
+      "by_draw": [
+        -0.00011744012541975435,
+        -0.00022673729135636034
+      ],
+      "controlled_gain": -0.003255513993436389,
+      "gain": -0.0001720887083880296,
+      "leave_one_task_out": {
+        "dev_01": 0.00014186529788273727,
+        "dev_02": -0.0002405572829443925,
+        "dev_03": -0.00041757414010248906
+      },
+      "midpoint_risk": 0.30565878905599314,
+      "noisy_gain": -0.00011188395101435766,
+      "relative_pct": -0.056316772805102985,
+      "shared_U": 0.689190621789334,
+      "shared_attempt_risk": 0.39766606479802746,
+      "shared_risk": 0.30574483341018716,
+      "shared_test_mse": 0.734521711204818,
+      "silent_U": 0.6893150765276335,
+      "silent_attempt_risk": 0.32607075500988475,
+      "silent_risk": 0.3055727447017991,
+      "silent_test_mse": 0.7344098272538037,
+      "task_gain": {
+        "dev_01": -0.0007999967209296188,
+        "dev_02": -3.515155927535929e-05,
+        "dev_03": 0.00031888215504083384
+      },
+      "task_sd": 0.0005718708961632503,
+      "task_signs": {
+        "helped": 1,
+        "hurt": 2,
+        "n": 3,
+        "tied": 0
+      },
+      "usage": {
+        "average_units": 0.07574814743589743,
+        "cached_tokens": 956032,
+        "completed_turns": 156,
+        "failed_explorations": 3,
+        "input_tokens": 2369586,
+        "jobs": 78,
+        "jobs_with_retry": 0,
+        "median_seconds": 45.835335895535536,
+        "output_tokens": 170837,
+        "reasoning_tokens": 0,
+        "reconnects": 0,
+        "reference_units": 5.9083555,
+        "retained": 70,
+        "seconds": 3731.1864894628525,
+        "status": {
+          "ok": 78
+        },
+        "throttles": 0
+      },
+      "utility_gain": -0.00012445473829947318
+    },
+    "gpt-6.3-astra/high": {
+      "attempt_gain": 0.0035202905242013305,
+      "by_draw": [
+        0.0038397198999972626,
+        9.291286543261501e-05
+      ],
+      "controlled_gain": 0.04690584378760112,
+      "gain": 0.001966316382714939,
+      "leave_one_task_out": {
+        "dev_01": 0.0011171532046622135,
+        "dev_02": 0.0010364799096679311,
+        "dev_03": 0.003745316033814672
+      },
+      "midpoint_risk": 0.29517927556124757,
+      "noisy_gain": 0.0017710613021396648,
+      "relative_pct": 0.6639317342852039,
+      "shared_U": 0.7005491427634163,
+      "shared_attempt_risk": 0.29314123649297835,
+      "shared_risk": 0.2941961173698901,
+      "shared_test_mse": 0.7233352762148256,
+      "silent_U": 0.6987195827069651,
+      "silent_attempt_risk": 0.2966615270171797,
+      "silent_risk": 0.29616243375260504,
+      "silent_test_mse": 0.7251063375169653,
+      "task_gain": {
+        "dev_01": 0.0036646427388203895,
+        "dev_02": 0.003825989328808954,
+        "dev_03": -0.0015916829194845272
+      },
+      "task_sd": 0.0030823736724096495,
+      "task_signs": {
+        "helped": 2,
+        "hurt": 1,
+        "n": 3,
+        "tied": 0
+      },
+      "usage": {
+        "average_units": 8.45587487179487,
+        "cached_tokens": 108544,
+        "completed_turns": 156,
+        "failed_explorations": 2,
+        "input_tokens": 2412053,
+        "jobs": 78,
+        "jobs_with_retry": 4,
+        "median_seconds": 57.36884337454103,
+        "output_tokens": 197771,
+        "reasoning_tokens": 43990,
+        "reconnects": 4,
+        "reference_units": 659.55824,
+        "retained": 34,
+        "seconds": 4692.627787079895,
+        "status": {
+          "ok": 78
+        },
+        "throttles": 4
+      },
+      "utility_gain": 0.001829560056451185
+    },
+    "gpt-6.3-astra/low": {
+      "attempt_gain": 0.003492348820755442,
+      "by_draw": [
+        0.0023404842018825978,
+        0.005654312999698763
+      ],
+      "controlled_gain": 0.051364829390542925,
+      "gain": 0.00399739860079068,
+      "leave_one_task_out": {
+        "dev_01": -0.0011082206557373186,
+        "dev_02": 0.009945758527575371,
+        "dev_03": 0.0031546579305339884
+      },
+      "midpoint_risk": 0.2968842352794304,
+      "noisy_gain": 0.0043148558002615856,
+      "relative_pct": 1.3374462501214013,
+      "shared_U": 0.7004394827913029,
+      "shared_attempt_risk": 0.2954910743644174,
+      "shared_risk": 0.29488553597903505,
+      "shared_test_mse": 0.7236777408978399,
+      "silent_U": 0.6957605656326089,
+      "silent_attempt_risk": 0.29898342318517285,
+      "silent_risk": 0.29888293457982573,
+      "silent_test_mse": 0.7279925966981015,
+      "task_gain": {
+        "dev_01": 0.014208637113846678,
+        "dev_02": -0.007899321252778702,
+        "dev_03": 0.005682879941304064
+      },
+      "task_sd": 0.01114993682928403,
+      "task_signs": {
+        "helped": 2,
+        "hurt": 1,
+        "n": 3,
+        "tied": 0
+      },
+      "usage": {
+        "average_units": 7.652296410256411,
+        "cached_tokens": 134272,
+        "completed_turns": 156,
+        "failed_explorations": 1,
+        "input_tokens": 2407354,
+        "jobs": 78,
+        "jobs_with_retry": 6,
+        "median_seconds": 44.42928293754812,
+        "output_tokens": 140920,
+        "reasoning_tokens": 1431,
+        "reconnects": 6,
+        "reference_units": 596.8791200000001,
+        "retained": 32,
+        "seconds": 3632.7849311663304,
+        "status": {
+          "ok": 78
+        },
+        "throttles": 6
+      },
+      "utility_gain": 0.0046789171586939515
+    }
+  },
+  "silent_rms": 0.022917808301160154,
+  "tasks": {
+    "dev_01": {
+      "attempt_gain": 0.0018249126215793554,
+      "by_draw": [
+        0.009304977748547216,
+        -0.0007583996324262432
+      ],
+      "gain": 0.00427328905806057,
+      "midpoint_risk": 0.294003322963612,
+      "noisy_gain": 0.004371321567329778,
+      "per_setting_rms": {
+        "gpt-6-luna/high": 0.0,
+        "gpt-6-luna/low": 0.0,
+        "gpt-6.3-astra/high": 0.00639401747578887,
+        "gpt-6.3-astra/low": 0.0064318616078802085
+      },
+      "prefix_risk": {
+        "black-box": 0.3022484443466431,
+        "generalist": 0.3023699063702355,
+        "interaction": 0.30236990637023536,
+        "sparse-linear": 0.30188490485694514,
+        "transform": 0.28861507031510825
+      },
+      "recipients_above_largest_rms": 5,
+      "recipients_above_noise": 5,
+      "relative_pct": 1.4429963960088372,
+      "shared_U": 0.6930082191863968,
+      "shared_attempt_risk": 0.2946209078908313,
+      "shared_risk": 0.2918666784345817,
+      "shared_test_mse": 0.7166974843691967,
+      "silent_U": 0.6883506751515547,
+      "silent_attempt_risk": 0.29644582051241064,
+      "silent_replay_rms": 0.004534652776774007,
+      "silent_risk": 0.29613996749264226,
+      "silent_test_mse": 0.7210688059365264,
+      "unique_senders": 2,
+      "utility_gain": 0.004657544034842087
+    },
+    "dev_02": {
+      "attempt_gain": -0.0052383597523529835,
+      "by_draw": [
+        -0.0031137538152621325,
+        0.0013210807285635173
+      ],
+      "gain": -0.0008963365433492521,
+      "midpoint_risk": 0.28994535241260067,
+      "noisy_gain": -0.0009831994549530654,
+      "per_setting_rms": {
+        "gpt-6-luna/high": 0.0,
+        "gpt-6-luna/low": 0.0,
+        "gpt-6.3-astra/high": 0.06524920801121972,
+        "gpt-6.3-astra/low": 0.04305425512154811
+      },
+      "prefix_risk": {
+        "black-box": 0.2968974990518077,
+        "generalist": 0.29339538433962753,
+        "interaction": 0.2983965024487666,
+        "sparse-linear": 0.2973726808887544,
+        "transform": 0.2981765974044072
+      },
+      "recipients_above_largest_rms": 5,
+      "recipients_above_noise": 5,
+      "relative_pct": -0.3096183978469784,
+      "shared_U": 0.7076632119628784,
+      "shared_attempt_risk": 0.2997296315452747,
+      "shared_risk": 0.29039352068427526,
+      "shared_test_mse": 0.7262852631114067,
+      "silent_U": 0.7086286537304904,
+      "silent_attempt_risk": 0.2944912717929217,
+      "silent_replay_rms": 0.03908685210580014,
+      "silent_risk": 0.289497184140926,
+      "silent_test_mse": 0.7253020636564537,
+      "unique_senders": 2,
+      "utility_gain": -0.0009654417676120408
+    },
+    "dev_03": {
+      "attempt_gain": -0.04105973318119266,
+      "by_draw": [
+        -0.0017267871035152593,
+        0.0036993040693490964
+      ],
+      "gain": 0.0009862584829169463,
+      "midpoint_risk": 0.31847097429618176,
+      "noisy_gain": 0.0010872693646950538,
+      "per_setting_rms": {
+        "gpt-6-luna/high": 0.0024742663718986067,
+        "gpt-6-luna/low": 0.00160258763842677,
+        "gpt-6.3-astra/high": 0.006491006402176763,
+        "gpt-6.3-astra/low": 0.007649017533465838
+      },
+      "prefix_risk": {
+        "black-box": 0.3273690144137269,
+        "generalist": 0.3126983401166131,
+        "interaction": 0.32730383870121466,
+        "sparse-linear": 0.3238220399458874,
+        "transform": 0.30887929350730253
+      },
+      "recipients_above_largest_rms": 5,
+      "recipients_above_noise": 5,
+      "relative_pct": 0.3092067326631193,
+      "shared_U": 0.6839307195304791,
+      "shared_attempt_risk": 0.3767340634853133,
+      "shared_risk": 0.31797784505472326,
+      "shared_test_mse": 0.7439929574444075,
+      "silent_U": 0.6828412173427127,
+      "silent_attempt_risk": 0.33567433030412064,
+      "silent_replay_rms": 0.005228071216001034,
+      "silent_risk": 0.3189641035376402,
+      "silent_test_mse": 0.7450802268091026,
+      "unique_senders": 2,
+      "utility_gain": 0.001089502187766378
+    }
+  },
+  "usage": {
+    "all_jobs": {
+      "average_units": 4.209170902140673,
+      "cached_tokens": 2206336,
+      "completed_turns": 654,
+      "failed_explorations": 10,
+      "input_tokens": 9958738,
+      "jobs": 327,
+      "jobs_with_retry": 15,
+      "median_seconds": 52.770275458926335,
+      "output_tokens": 770730,
+      "reasoning_tokens": 113914,
+      "reconnects": 15,
+      "reference_units": 1376.398885,
+      "retained": 196,
+      "seconds": 17809.757124673575,
+      "status": {
+        "ok": 327
+      },
+      "throttles": 15
+    },
+    "elapsed_seconds": 2001.894095,
+    "prefix": {
+      "average_units": 7.165066666666666,
+      "cached_tokens": 15360,
+      "completed_turns": 30,
+      "failed_explorations": 0,
+      "input_tokens": 416927,
+      "jobs": 15,
+      "jobs_with_retry": 5,
+      "median_seconds": 52.86777437501587,
+      "output_tokens": 27009,
+      "reasoning_tokens": 1124,
+      "reconnects": 5,
+      "reference_units": 107.476,
+      "retained": 0,
+      "seconds": 944.4449148757849,
+      "status": {
+        "ok": 15
+      },
+      "throttles": 5
+    },
+    "receivers": {
+      "average_units": 4.067060528846154,
+      "cached_tokens": 2190976,
+      "completed_turns": 624,
+      "failed_explorations": 10,
+      "input_tokens": 9541811,
+      "jobs": 312,
+      "jobs_with_retry": 10,
+      "median_seconds": 52.72413685452193,
+      "output_tokens": 743721,
+      "reasoning_tokens": 112790,
+      "reconnects": 10,
+      "reference_units": 1268.922885,
+      "retained": 196,
+      "seconds": 16865.31220979779,
+      "status": {
+        "ok": 312
+      },
+      "throttles": 10
+    },
+    "shared": {
+      "average_units": 4.0152465260416665,
+      "cached_tokens": 1456640,
+      "completed_turns": 384,
+      "failed_explorations": 7,
+      "input_tokens": 5887848,
+      "jobs": 192,
+      "jobs_with_retry": 7,
+      "median_seconds": 52.636952625005506,
+      "output_tokens": 455302,
+      "reasoning_tokens": 67923,
+      "reconnects": 7,
+      "reference_units": 770.927333,
+      "retained": 118,
+      "seconds": 10384.817567629274,
+      "status": {
+        "ok": 192
+      },
+      "throttles": 7
+    },
+    "silent": {
+      "average_units": 4.149962933333333,
+      "cached_tokens": 734336,
+      "completed_turns": 240,
+      "failed_explorations": 3,
+      "input_tokens": 3653963,
+      "jobs": 120,
+      "jobs_with_retry": 3,
+      "median_seconds": 53.32511814602185,
+      "output_tokens": 288419,
+      "reasoning_tokens": 44867,
+      "reconnects": 3,
+      "reference_units": 497.995552,
+      "retained": 78,
+      "seconds": 6480.494642168516,
+      "status": {
+        "ok": 120
+      },
+      "throttles": 3
+    }
+  }
+}

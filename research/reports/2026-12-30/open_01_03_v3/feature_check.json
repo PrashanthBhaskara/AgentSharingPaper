@@ -1,0 +1,13 @@
+{
+  "basis_columns": 5851,
+  "coefficient": 0.20091034407090053,
+  "l1_norm_coefficients": 2.64250287456227,
+  "max_abs_dual_defect": 6.315260814293566e-14,
+  "max_abs_reconstruction_error": 6.559197629485425e-13,
+  "recipient": "black-box",
+  "rows": 10000,
+  "sender": "interaction",
+  "task": "dev_02",
+  "term": "x040 * x069",
+  "weights_sha256": "0b04ec02c1f9586ac35053273dbc07b16c90ab458d4cdbc3bd85725a267967f0"
+}

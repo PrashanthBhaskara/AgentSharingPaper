@@ -1,0 +1,181 @@
+{
+  "campaign": "open-20261230-v3",
+  "based_on": "ChatGPT Pro login, Codex desktop usage and credit checks, local launch records and terminal response receipts",
+  "spending_limit_usd": 0,
+  "observed_incremental_spend_usd": 0,
+  "ordinary_usage_allowed": true,
+  "api_key_supplied": false,
+  "credits_unchanged": true,
+  "mode": "Read the account status before each bounded batch. Require unchanged balance, same account and weekly window, ordinary plan usage, no spend or quota warning, and below 20% of included usage. Amounts and account identifiers remain private. The weekly percentage covers the entire account.",
+  "start": {
+    "label": "begin",
+    "stamp": "2026-12-30 20:58:49 UTC",
+    "pct": 4,
+    "unchanged": true,
+    "ok": true,
+    "epoch": 1798664329
+  },
+  "batches": [
+    {
+      "label": "prefix 0..14",
+      "stamp": "2026-12-30 20:59:32 UTC",
+      "pct": 4,
+      "unchanged": true,
+      "ok": true,
+      "epoch": 1798664372,
+      "jobs": 15
+    },
+    {
+      "label": "forks 0..29",
+      "stamp": "2026-12-30 21:01:45 UTC",
+      "pct": 5,
+      "ok": true,
+      "unchanged": true,
+      "epoch": 1798664505,
+      "jobs": 30
+    },
+    {
+      "label": "forks 30..59",
+      "stamp": "2026-12-30 21:04:00 UTC",
+      "pct": 5,
+      "unchanged": true,
+      "ok": true,
+      "epoch": 1798664640,
+      "jobs": 30
+    },
+    {
+      "label": "forks 60..89",
+      "stamp": "2026-12-30 21:06:53 UTC",
+      "pct": 5,
+      "unchanged": true,
+      "ok": true,
+      "epoch": 1798664813,
+      "jobs": 30
+    },
+    {
+      "label": "forks 90..119",
+      "stamp": "2026-12-30 21:09:46 UTC",
+      "pct": 6,
+      "unchanged": true,
+      "ok": true,
+      "epoch": 1798664986,
+      "jobs": 30
+    },
+    {
+      "label": "forks 120..149",
+      "stamp": "2026-12-30 21:12:56 UTC",
+      "pct": 6,
+      "unchanged": true,
+      "ok": true,
+      "epoch": 1798665176,
+      "jobs": 30
+    },
+    {
+      "label": "forks 150..179",
+      "stamp": "2026-12-30 21:16:01 UTC",
+      "pct": 6,
+      "unchanged": true,
+      "ok": true,
+      "epoch": 1798665361,
+      "jobs": 30
+    },
+    {
+      "label": "forks 180..209",
+      "stamp": "2026-12-30 21:19:10 UTC",
+      "pct": 6,
+      "unchanged": true,
+      "ok": true,
+      "epoch": 1798665550,
+      "jobs": 30
+    },
+    {
+      "label": "forks 210..239",
+      "stamp": "2026-12-30 21:22:19 UTC",
+      "pct": 6,
+      "unchanged": true,
+      "ok": true,
+      "epoch": 1798665739,
+      "jobs": 30
+    },
+    {
+      "label": "forks 240..269",
+      "stamp": "2026-12-30 21:25:29 UTC",
+      "pct": 7,
+      "unchanged": true,
+      "ok": true,
+      "epoch": 1798665929,
+      "jobs": 30
+    },
+    {
+      "label": "forks 270..299",
+      "stamp": "2026-12-30 21:28:09 UTC",
+      "pct": 7,
+      "unchanged": true,
+      "ok": true,
+      "epoch": 1798666089,
+      "jobs": 30
+    },
+    {
+      "label": "forks 300..311",
+      "stamp": "2026-12-30 21:31:18 UTC",
+      "pct": 7,
+      "unchanged": true,
+      "ok": true,
+      "epoch": 1798666278,
+      "jobs": 12
+    }
+  ],
+  "after": {
+    "label": "final collected up to 312",
+    "stamp": "2026-12-30 21:33:06 UTC",
+    "pct": 7,
+    "unchanged": true,
+    "ok": true,
+    "epoch": 1798666386
+  },
+  "report": {
+    "label": "report checks",
+    "stamp": "2026-12-30 21:34:47 UTC",
+    "pct": 7,
+    "unchanged": true,
+    "ok": true,
+    "epoch": 1798666487
+  },
+  "remote_rechecks": [
+    {
+      "checked": "2026-12-30 21:16:01 UTC",
+      "code": 0,
+      "remote_heads": 11,
+      "allMatch": true,
+      "changed": []
+    },
+    {
+      "checked": "2026-12-30 21:33:27 UTC",
+      "code": 0,
+      "remote_heads": 11,
+      "allMatch": true,
+      "changed": []
+    }
+  ],
+  "final_fingerprint_scan": "Exactly three sets of native records, each containing a previously prepared prefix archive plus the new forks and report. All nine were verified.",
+  "usage": {
+    "average_units": 4.209170902140673,
+    "cached_tokens": 2206336,
+    "completed_turns": 654,
+    "failed_explorations": 10,
+    "input_tokens": 9958738,
+    "jobs": 327,
+    "jobs_with_retry": 15,
+    "median_seconds": 52.770275458926335,
+    "output_tokens": 770730,
+    "reasoning_tokens": 113914,
+    "reconnects": 15,
+    "reference_units": 1376.398885,
+    "retained": 196,
+    "seconds": 17809.757124673575,
+    "status": {
+      "ok": 327
+    },
+    "throttles": 15
+  }
+}

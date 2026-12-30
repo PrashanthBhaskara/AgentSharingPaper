@@ -1,0 +1,57 @@
+{
+  "checked_before": "2026-12-30 20:58:49 UTC",
+  "verified_at": "before the first prefix dispatch",
+  "base": "6aa86dfd7fc126e4240293c7bc05808c2b19bba0",
+  "task_inputs": {
+    "dev_01": {
+      "fingerprint": "b6db9459c6d0df7e051eb1880f86526936ff3ef13f1d61c36c3ab795237adb5d",
+      "train": "5929736059811b5b936d58e55cd3777d2e1ef151d8d16a06e51adf6464094f7f",
+      "origin": "bridge-20261230-dev_01-v2"
+    },
+    "dev_02": {
+      "fingerprint": "02ea6b2ebc274d96c726200a536eb721a0e41d0d069865e4e6f2af79689a57d6",
+      "train": "0f4d99ed38c3ae232f807fc4c2a22e63da7154fa494508d91bf7830ded1043e5",
+      "origin": "bridge-20261230-dev_02-v2"
+    },
+    "dev_03": {
+      "fingerprint": "3d48d128e7369d58a449f6fb1ac14b3bc8aa343ded7ab84d07c742066f497c52",
+      "train": "4c419342f9f78bebafb83df7bcb94aa0f56a2138107a4ddeb2d98a6d140ae374",
+      "origin": "bridge-20261230-dev_03-v2"
+    }
+  },
+  "external_scope": "Live remote Git refs checked against committed files by research/imports/2026-12-30/verify_branch_coverage.py --live. History, PR descriptions, comments and visible project activity checked for matching runs. Never-pushed work is outside this check.",
+  "heads": [
+    "OK origin/refs/heads/Dhruv_tests 6aa86dfd7fc1 active=136 archived=0 unresolved=0 ancestor=True",
+    "OK origin/refs/heads/dhruv/import-teammate-work-2026-12-28 17d875aa8595 active=114 archived=0 unresolved=0 ancestor=True",
+    "OK origin/refs/heads/dhruv/proposal-and-examples 24b42c3dda6f active=16 archived=0 unresolved=0 ancestor=True",
+    "OK origin/refs/heads/evaluation-harness 5f2ae2b7a37b active=76 archived=1 unresolved=0 ancestor=True",
+    "OK origin/refs/heads/main 30f14c89d270 active=69 archived=2 unresolved=0 ancestor=True",
+    "OK origin/refs/heads/pilot-agents 0b035d58f2fc active=76 archived=1 unresolved=0 ancestor=True",
+    "OK origin/refs/heads/regime-v1-dataset e6bb0b911118 active=61 archived=2 unresolved=0 ancestor=True",
+    "OK origin/refs/pull/1/head 838337452ca6 active=60 archived=2 unresolved=0 ancestor=True",
+    "OK origin/refs/pull/2/head e6bb0b911118 active=61 archived=2 unresolved=0 ancestor=True",
+    "OK origin/refs/pull/3/head 0b035d58f2fc active=76 archived=1 unresolved=0 ancestor=True",
+    "OK personal/refs/heads/main 24b42c3dda6f active=16 archived=0 unresolved=0 ancestor=True"
+  ],
+  "repository": {
+    "url": "https://github.com/PrashanthBhaskara/AgentSharingPaper",
+    "team_branches": 7,
+    "personal_branches": 1,
+    "pull_requests": 3,
+    "issues": 0,
+    "commit_comments": 0,
+    "visible_forks": 0,
+    "releases": 0,
+    "actions_runs": 0,
+    "actions_artifacts": 0,
+    "matching_open_ended_results": 0
+  },
+  "local_scope": "Checked runs, assignment IDs, native manifests and training task fingerprints before any new inference. Previous work on these seeds was scripted. Three prepared input bundles were reused. The open-ended dev_00 result, earlier controlled selection experiment and teammates’ main_000 and regime_v1_000 runs are excluded.",
+  "assignment_verification": [
+    "dev_01 balanced 104 unique assignments all checkpoints and first-supported packets exact",
+    "dev_02 balanced 104 unique assignments all checkpoints and first-supported packets exact",
+    "dev_03 balanced 104 unique assignments all checkpoints and first-supported packets exact",
+    "327 distinct job IDs"
+  ],
+  "branch_heads_check_finished": "before first inference, with assignment verification during the initial continuation batch"
+}

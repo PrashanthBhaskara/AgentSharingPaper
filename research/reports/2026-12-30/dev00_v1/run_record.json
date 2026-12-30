@@ -1,0 +1,68 @@
+{
+  "design": {
+    "name": "dev00-codex-20261230-v1",
+    "date": "2026-12-30 17:49:04 UTC",
+    "scope": "Single open-ended development screen, dev_00. No fitting, replacement, further task, paid API, or publication.",
+    "head": "6aa86dfd7fc126e4240293c7bc05808c2b19bba0",
+    "source": "dhruv-prefix-20261230-v1",
+    "fingerprint": "f6163339610a3a457ced5d63475997c08e5e50df2397e114aecb962e361382f4",
+    "train": "8198fdc54cf507fb38540df7c9a5d4bdd682c7eab19f40af7e5f79147cc4848e",
+    "dedup": "All 7 team tips and 1 personal tip plus three PR heads covered at preflight. No recorded dev_00 run on GitHub, no open or closed issues, 0 forks, 0 releases. 11 committed training datasets differ. 276 prior usage files were fixtures, six S02_0 reports only. Prior dev_00 scripted screen/controls/timing excluded. No visibility into other users' private work.",
+    "system": "Codex CLI, ChatGPT only, use standard gpt-6.3-astra medium. One train-only computation designed by each worker plus one final model and notebook on each boundary. Isolated stateless contexts. No tool access for model. Fixed time and byte budgets and pre-dispatch usage checks. Cap at 5 prefixes + 18 follow-ups, two turns each. Spend cap $0. No retries for completed inference. Stop on any provider budget issue.",
+    "contrasts": "Five roles frozen as assigned. First supported report from transform and interaction, nonself distinct single-packet arms. One no-message reference per recipient, one identical independent no-message replay for stochastic variation. No merged packets. Preset shuffled assignment order. Report all failures and retain valid prefix on tie or failure.",
+    "primary": "Mean over eligible sender-recipient edges of risk(none) - risk(message) on validation-selected prediction. Risk = test MSE to conditional mean. Positive favors sharing. No causal generalization or inference from a single task.",
+    "secondary": "Held-out noisy MSE and utility; raw next-step gain. Record mean per recipient, per sender, leave-one-recipient-out, and contrasts against replay, midpoint and both controls. Quantify paired no-send RMS by recipient. Treat abs(gain) <=1e-10 as tie. Inspect packet fidelity and prefix overlap only after all submissions locked. Report training evidence, failures and unchanged artifacts."
+  },
+  "completed": true,
+  "protocol": "native_prefix -> native_forks -> native_report",
+  "unique_jobs": 23,
+  "completed_turns": 46,
+  "events": {
+    "thread.started": 46,
+    "turn.started": 46,
+    "notice": 46,
+    "message": 46,
+    "turn.completed": 46
+  },
+  "startup_exceptions": [
+    {
+      "folder": "prefix-returns",
+      "completed_turns": 0,
+      "record_sha256": "ed0d88f806a93b4d8a489aecaeb5d5f6ef00506132b6cd3d33934402f0dca238"
+    },
+    {
+      "folder": "prefix-returns-v2",
+      "completed_turns": 0,
+      "record_sha256": "1db4951f64d2aca9958f3c879d834fdb97802a236b27d177bc37eec440840e00"
+    }
+  ],
+  "model": "gpt-6.3-astra",
+  "client": "ChatGPT.app bundled Codex CLI 0.180.0-alpha.5.1",
+  "effort": "medium",
+  "inference_window_seconds": 621.005136,
+  "start_utc": "2026-12-30T17:51:59.071979+00:00",
+  "finish_utc": "2026-12-30T18:02:20.077115+00:00",
+  "source_checksums": {
+    "dhruv-prefix-20261230-v1": "2e4af34c0ba368e118314f873fe92381d950d97b3c344f9d5de6447a57c25a0d",
+    "dev00-codex-20261230-v1-forks": "97a0ad2391c47b6c0b0e1e82b995ff8a8972734817a9d1f277adf60a43bcc4d0",
+    "dev00-codex-20261230-v1-report": "a26f1979eda0c1fbd1052224f5c40568e121463f0f5115045da81579f10e5f1f"
+  },
+  "operator_checksums": {
+    "design.json": "7f5f05b8265115a970bfe2cc6beb4c69b2e2ab362d25f78d02a950319877b050",
+    "launch_v3.py": "95f9e0cf0f00a76cd9777208f61f3d876ee91067fe5531d391f9ae734790feaf",
+    "box3.py": "194da9fc514dc0ad193ee4921bcc2264df52e8ebd0475a71d783ea26822d036a",
+    "audit_dispatch.py": "2f627e9615968d35e4d213432ee341fc5ad42c08953d40aa99f6c4c3e1d5fa69",
+    "explore.schema.json": "2d46507a079efe84f9f5f1332a51e87c80eccbe932b258efcd5cadd3f42a674c",
+    "submit.schema.json": "92a7b6e6ba88b9ca5bb47438a55477caacef8b3ebff1f1c36ff4739dd46ffff8"
+  },
+  "account": {
+    "first_used_percent": 1,
+    "last_used_percent": 2,
+    "checked": 18,
+    "credits_unchanged": true,
+    "usage_window_minutes": 10080,
+    "first_check": "2026-12-30 17:48:36 UTC",
+    "last_check": "2026-12-30 18:02:48 UTC",
+    "transient_guard_holds": 1
+  }
+}
