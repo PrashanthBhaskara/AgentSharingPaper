@@ -1,0 +1,6 @@
+# Rehearsal environment (Python 3.12.4)
+numpy==1.26.4
+pandas==2.2.3
+scipy==1.15.3
+scikit-learn==1.8.0
+threadpoolctl==3.6.0
