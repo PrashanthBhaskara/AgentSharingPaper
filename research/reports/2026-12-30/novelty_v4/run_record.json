@@ -1,0 +1,543 @@
+{
+  "run": "novelty-20261230-v4",
+  "study_commit": "229d4b9de6e45f0197411ae0b9dfd824fab988b7",
+  "source_repository": "https://github.com/PrashanthBhaskara/AgentSharingPaper",
+  "client": "Codex CLI 0.180.0-alpha.5.1 via included ChatGPT Pro login",
+  "environment": {
+    "python": "3.12.4",
+    "numpy": "1.26.4",
+    "pandas": "2.2.3",
+    "scipy": "1.15.3",
+    "scikit-learn": "1.8.0",
+    "statsmodels": "0.14.5",
+    "Pillow": "10.3.0"
+  },
+  "disjointness": {
+    "preflight": {
+      "checked": "2026-12-30 21:59:05 UTC",
+      "code": 0,
+      "remote_heads": 11,
+      "allMatch": true,
+      "changed": []
+    },
+    "initial_heads": [
+      "OK origin/refs/heads/Dhruv_tests 6aa86dfd7fc1 active=136 archived=0 unresolved=0 ancestor=True",
+      "OK origin/refs/heads/dhruv/import-teammate-work-2026-12-28 17d875aa8595 active=114 archived=0 unresolved=0 ancestor=True",
+      "OK origin/refs/heads/dhruv/proposal-and-examples 24b42c3dda6f active=16 archived=0 unresolved=0 ancestor=True",
+      "OK origin/refs/heads/evaluation-harness 5f2ae2b7a37b active=76 archived=1 unresolved=0 ancestor=True",
+      "OK origin/refs/heads/main 30f14c89d270 active=69 archived=2 unresolved=0 ancestor=True",
+      "OK origin/refs/heads/pilot-agents 0b035d58f2fc active=76 archived=1 unresolved=0 ancestor=True",
+      "OK origin/refs/heads/regime-v1-dataset e6bb0b911118 active=61 archived=2 unresolved=0 ancestor=True",
+      "OK origin/refs/pull/1/head 838337452ca6 active=60 archived=2 unresolved=0 ancestor=True",
+      "OK origin/refs/pull/2/head e6bb0b911118 active=61 archived=2 unresolved=0 ancestor=True",
+      "OK origin/refs/pull/3/head 0b035d58f2fc active=76 archived=1 unresolved=0 ancestor=True",
+      "OK personal/refs/heads/main 24b42c3dda6f active=16 archived=0 unresolved=0 ancestor=True"
+    ],
+    "initial_commit": "6aa86dfd7fc126e4240293c7bc05808c2b19bba0",
+    "midpoint": {
+      "checked": "2026-12-30 22:23:12 UTC",
+      "exit": 0,
+      "heads": 11,
+      "unchanged_teammates": true,
+      "mine": "OK origin/refs/heads/Dhruv_tests 229d4b9de6e4 active=202 archived=0 unresolved=0 ancestor=True",
+      "others": [
+        "OK origin/refs/heads/dhruv/import-teammate-work-2026-12-28 17d875aa8595 active=114 archived=0 unresolved=0 ancestor=True",
+        "OK origin/refs/heads/dhruv/proposal-and-examples 24b42c3dda6f active=16 archived=0 unresolved=0 ancestor=True",
+        "OK origin/refs/heads/evaluation-harness 5f2ae2b7a37b active=76 archived=1 unresolved=0 ancestor=True",
+        "OK origin/refs/heads/main 30f14c89d270 active=69 archived=2 unresolved=0 ancestor=True",
+        "OK origin/refs/heads/pilot-agents 0b035d58f2fc active=76 archived=1 unresolved=0 ancestor=True",
+        "OK origin/refs/heads/regime-v1-dataset e6bb0b911118 active=61 archived=2 unresolved=0 ancestor=True",
+        "OK origin/refs/pull/1/head 838337452ca6 active=60 archived=2 unresolved=0 ancestor=True",
+        "OK origin/refs/pull/2/head e6bb0b911118 active=61 archived=2 unresolved=0 ancestor=True",
+        "OK origin/refs/pull/3/head 0b035d58f2fc active=76 archived=1 unresolved=0 ancestor=True",
+        "OK personal/refs/heads/main 24b42c3dda6f active=16 archived=0 unresolved=0 ancestor=True"
+      ]
+    },
+    "after": {
+      "checked": "2026-12-30 23:00:21 UTC",
+      "exit": 0,
+      "heads": 11,
+      "unchanged_teammates": true,
+      "mine": "OK origin/refs/heads/Dhruv_tests 229d4b9de6e4 active=202 archived=0 unresolved=0 ancestor=True",
+      "others": [
+        "OK origin/refs/heads/dhruv/import-teammate-work-2026-12-28 17d875aa8595 active=114 archived=0 unresolved=0 ancestor=True",
+        "OK origin/refs/heads/dhruv/proposal-and-examples 24b42c3dda6f active=16 archived=0 unresolved=0 ancestor=True",
+        "OK origin/refs/heads/evaluation-harness 5f2ae2b7a37b active=76 archived=1 unresolved=0 ancestor=True",
+        "OK origin/refs/heads/main 30f14c89d270 active=69 archived=2 unresolved=0 ancestor=True",
+        "OK origin/refs/heads/pilot-agents 0b035d58f2fc active=76 archived=1 unresolved=0 ancestor=True",
+        "OK origin/refs/heads/regime-v1-dataset e6bb0b911118 active=61 archived=2 unresolved=0 ancestor=True",
+        "OK origin/refs/pull/1/head 838337452ca6 active=60 archived=2 unresolved=0 ancestor=True",
+        "OK origin/refs/pull/2/head e6bb0b911118 active=61 archived=2 unresolved=0 ancestor=True",
+        "OK origin/refs/pull/3/head 0b035d58f2fc active=76 archived=1 unresolved=0 ancestor=True",
+        "OK personal/refs/heads/main 24b42c3dda6f active=16 archived=0 unresolved=0 ancestor=True"
+      ]
+    },
+    "scope": "Local runs, Git history, branch and pull request heads, visible project activity. No wide task or fingerprint overlap found at reservation. The novelty match in PR 3 concerns a transfer evaluator. Work outside these records is unobservable.",
+    "visible_issues": 0,
+    "visible_forks": 0,
+    "visible_releases": 0,
+    "visible_pull_requests": 3,
+    "actions_runs": 0,
+    "artifacts": 0
+  },
+  "billing": {
+    "additional_spend_limit_usd": 0,
+    "observed_incremental_spend_usd": 0,
+    "billing_evidence": "No API key supplied. Same login, ordinary included usage and unchanged credit balance at all recorded checks. No billing statement requested. Percentages cover the entire account.",
+    "batches_verified": 38,
+    "checks": [
+      {
+        "label": "preflight",
+        "stamp": "2026-12-30 21:58:50 UTC",
+        "pct": 7,
+        "unchanged": true,
+        "ok": true,
+        "epoch": 1798667930
+      },
+      {
+        "label": "scout 0..47",
+        "stamp": "2026-12-30 22:02:45 UTC",
+        "pct": 8,
+        "unchanged": true,
+        "ok": true,
+        "epoch": 1798668165
+      },
+      {
+        "label": "scout 48..95",
+        "stamp": "2026-12-30 22:03:45 UTC",
+        "pct": 8,
+        "unchanged": true,
+        "ok": true,
+        "epoch": 1798668225
+      },
+      {
+        "label": "scout 96..143",
+        "stamp": "2026-12-30 22:04:44 UTC",
+        "pct": 8,
+        "unchanged": true,
+        "ok": true,
+        "epoch": 1798668284
+      },
+      {
+        "label": "scout 144..191",
+        "stamp": "2026-12-30 22:05:43 UTC",
+        "pct": 8,
+        "unchanged": true,
+        "ok": true,
+        "epoch": 1798668343
+      },
+      {
+        "label": "scout 192..239",
+        "stamp": "2026-12-30 22:06:44 UTC",
+        "pct": 8,
+        "unchanged": true,
+        "ok": true,
+        "epoch": 1798668404
+      },
+      {
+        "label": "scout 240..255",
+        "stamp": "2026-12-30 22:07:43 UTC",
+        "pct": 8,
+        "unchanged": true,
+        "ok": true,
+        "epoch": 1798668463
+      },
+      {
+        "label": "scout finished",
+        "stamp": "2026-12-30 22:08:14 UTC",
+        "pct": 8,
+        "unchanged": true,
+        "ok": true,
+        "epoch": 1798668494
+      },
+      {
+        "label": "receive 0..47",
+        "stamp": "2026-12-30 22:08:22 UTC",
+        "pct": 8,
+        "unchanged": true,
+        "ok": true,
+        "epoch": 1798668502
+      },
+      {
+        "label": "receive 48..95",
+        "stamp": "2026-12-30 22:09:46 UTC",
+        "pct": 8,
+        "unchanged": true,
+        "ok": true,
+        "epoch": 1798668586
+      },
+      {
+        "label": "receive 96..143",
+        "stamp": "2026-12-30 22:11:29 UTC",
+        "pct": 8,
+        "unchanged": true,
+        "ok": true,
+        "epoch": 1798668689
+      },
+      {
+        "label": "receive 144..191",
+        "stamp": "2026-12-30 22:12:53 UTC",
+        "pct": 8,
+        "unchanged": true,
+        "ok": true,
+        "epoch": 1798668773
+      },
+      {
+        "label": "receive 192..239",
+        "stamp": "2026-12-30 22:14:42 UTC",
+        "pct": 8,
+        "unchanged": true,
+        "ok": true,
+        "epoch": 1798668882
+      },
+      {
+        "label": "receive 240..287",
+        "stamp": "2026-12-30 22:16:31 UTC",
+        "pct": 9,
+        "unchanged": true,
+        "ok": true,
+        "epoch": 1798668991
+      },
+      {
+        "label": "receive 288..335",
+        "stamp": "2026-12-30 22:17:55 UTC",
+        "pct": 9,
+        "unchanged": true,
+        "ok": true,
+        "epoch": 1798669075
+      },
+      {
+        "label": "receive 336..383",
+        "stamp": "2026-12-30 22:19:44 UTC",
+        "pct": 9,
+        "unchanged": true,
+        "ok": true,
+        "epoch": 1798669184
+      },
+      {
+        "label": "receive 384..431",
+        "stamp": "2026-12-30 22:21:09 UTC",
+        "pct": 9,
+        "unchanged": true,
+        "ok": true,
+        "epoch": 1798669269
+      },
+      {
+        "label": "receive 432..479",
+        "stamp": "2026-12-30 22:22:45 UTC",
+        "pct": 9,
+        "unchanged": true,
+        "ok": true,
+        "epoch": 1798669365
+      },
+      {
+        "label": "receive 480..527",
+        "stamp": "2026-12-30 22:24:09 UTC",
+        "pct": 9,
+        "unchanged": true,
+        "ok": true,
+        "epoch": 1798669449
+      },
+      {
+        "label": "receive 528..575",
+        "stamp": "2026-12-30 22:25:33 UTC",
+        "pct": 9,
+        "unchanged": true,
+        "ok": true,
+        "epoch": 1798669533
+      },
+      {
+        "label": "receive 576..623",
+        "stamp": "2026-12-30 22:27:23 UTC",
+        "pct": 9,
+        "unchanged": true,
+        "ok": true,
+        "epoch": 1798669643
+      },
+      {
+        "label": "receive 624..671",
+        "stamp": "2026-12-30 22:28:47 UTC",
+        "pct": 10,
+        "unchanged": true,
+        "ok": true,
+        "epoch": 1798669727
+      },
+      {
+        "label": "receive 672..719",
+        "stamp": "2026-12-30 22:30:37 UTC",
+        "pct": 10,
+        "unchanged": true,
+        "ok": true,
+        "epoch": 1798669837
+      },
+      {
+        "label": "receive 720..767",
+        "stamp": "2026-12-30 22:32:01 UTC",
+        "pct": 10,
+        "unchanged": true,
+        "ok": true,
+        "epoch": 1798669921
+      },
+      {
+        "label": "receive 768..815",
+        "stamp": "2026-12-30 22:33:50 UTC",
+        "pct": 10,
+        "unchanged": true,
+        "ok": true,
+        "epoch": 1798670030
+      },
+      {
+        "label": "receive 816..863",
+        "stamp": "2026-12-30 22:35:14 UTC",
+        "pct": 10,
+        "unchanged": true,
+        "ok": true,
+        "epoch": 1798670114
+      },
+      {
+        "label": "receive 864..911",
+        "stamp": "2026-12-30 22:37:00 UTC",
+        "pct": 10,
+        "unchanged": true,
+        "ok": true,
+        "epoch": 1798670220
+      },
+      {
+        "label": "receive 912..959",
+        "stamp": "2026-12-30 22:38:42 UTC",
+        "pct": 10,
+        "unchanged": true,
+        "ok": true,
+        "epoch": 1798670322
+      },
+      {
+        "label": "receive 960..1007",
+        "stamp": "2026-12-30 22:40:07 UTC",
+        "pct": 10,
+        "unchanged": true,
+        "ok": true,
+        "epoch": 1798670407
+      },
+      {
+        "label": "receive 1008..1055",
+        "stamp": "2026-12-30 22:41:44 UTC",
+        "pct": 10,
+        "unchanged": true,
+        "ok": true,
+        "epoch": 1798670504
+      },
+      {
+        "label": "receive 1056..1103",
+        "stamp": "2026-12-30 22:43:07 UTC",
+        "pct": 10,
+        "unchanged": true,
+        "ok": true,
+        "epoch": 1798670587
+      },
+      {
+        "label": "receive 1104..1151",
+        "stamp": "2026-12-30 22:44:49 UTC",
+        "pct": 11,
+        "unchanged": true,
+        "ok": true,
+        "epoch": 1798670689
+      },
+      {
+        "label": "receive 1152..1199",
+        "stamp": "2026-12-30 22:46:14 UTC",
+        "pct": 11,
+        "unchanged": true,
+        "ok": true,
+        "epoch": 1798670774
+      },
+      {
+        "label": "receive 1200..1247",
+        "stamp": "2026-12-30 22:47:39 UTC",
+        "pct": 11,
+        "unchanged": true,
+        "ok": true,
+        "epoch": 1798670859
+      },
+      {
+        "label": "receive 1248..1295",
+        "stamp": "2026-12-30 22:49:28 UTC",
+        "pct": 11,
+        "unchanged": true,
+        "ok": true,
+        "epoch": 1798670968
+      },
+      {
+        "label": "receive 1296..1343",
+        "stamp": "2026-12-30 22:51:14 UTC",
+        "pct": 11,
+        "unchanged": true,
+        "ok": true,
+        "epoch": 1798671074
+      },
+      {
+        "label": "receive 1344..1391",
+        "stamp": "2026-12-30 22:52:38 UTC",
+        "pct": 11,
+        "unchanged": true,
+        "ok": true,
+        "epoch": 1798671158
+      },
+      {
+        "label": "receive 1392..1439",
+        "stamp": "2026-12-30 22:54:26 UTC",
+        "pct": 11,
+        "unchanged": true,
+        "ok": true,
+        "epoch": 1798671266
+      },
+      {
+        "label": "receive 1440..1487",
+        "stamp": "2026-12-30 22:56:16 UTC",
+        "pct": 11,
+        "unchanged": true,
+        "ok": true,
+        "epoch": 1798671376
+      },
+      {
+        "label": "receive 1488..1535",
+        "stamp": "2026-12-30 22:57:41 UTC",
+        "pct": 11,
+        "unchanged": true,
+        "ok": true,
+        "epoch": 1798671461
+      },
+      {
+        "label": "receive finished",
+        "stamp": "2026-12-30 23:00:03 UTC",
+        "pct": 12,
+        "unchanged": true,
+        "ok": true,
+        "epoch": 1798671603
+      },
+      {
+        "label": "post-audit",
+        "stamp": "2026-12-30 23:01:51 UTC",
+        "pct": 12,
+        "unchanged": true,
+        "ok": true,
+        "epoch": 1798671711
+      }
+    ]
+  },
+  "worker_inventory": {
+    "sha256": "23ef3aa498c3957e69482c8fc2f11b0173f815d1418be6fc4f8676557b0d4972",
+    "files": 11941,
+    "finished": "2026-12-30T23:01:33.097201+00:00"
+  },
+  "preliminary_checks": "Synthetic valid and invalid submissions tested the isolated runner before the study. The two local cases are outside the bank.",
+  "rate_reference": "https://help.openai.com/en/articles/12642688-chatgpt-rate-card-for-plus-pro-and-business",
+  "rates_accessed_utc": "2026-12-30",
+  "raw_run": "runs/dhruv_v4/novelty-20261230-v4",
+  "usage": {
+    "all": {
+      "cached_tokens": 11534336,
+      "input_tokens": 21503823,
+      "median_seconds": 11.524155833409168,
+      "n": 1792,
+      "output_tokens": 766755,
+      "rate_limits": 179,
+      "reasoning_tokens": 370849,
+      "retained": 68,
+      "retries": 179,
+      "status": {
+        "invalid": 5,
+        "ok": 1787
+      },
+      "total_seconds": 24683.006914348807,
+      "turns": 1792
+    },
+    "arms": {
+      "new": {
+        "cached_tokens": 3151360,
+        "input_tokens": 6161820,
+        "median_seconds": 13.734833521419205,
+        "n": 512,
+        "output_tokens": 252803,
+        "rate_limits": 57,
+        "reasoning_tokens": 119922,
+        "retained": 8,
+        "retries": 57,
+        "status": {
+          "invalid": 3,
+          "ok": 509
+        },
+        "total_seconds": 7940.268153427867,
+        "turns": 512
+      },
+      "repeat": {
+        "cached_tokens": 2956928,
+        "input_tokens": 6161786,
+        "median_seconds": 12.833110228530131,
+        "n": 512,
+        "output_tokens": 246040,
+        "rate_limits": 52,
+        "reasoning_tokens": 116932,
+        "retained": 30,
+        "retries": 52,
+        "status": {
+          "invalid": 1,
+          "ok": 511
+        },
+        "total_seconds": 7751.320178663591,
+        "turns": 512
+      },
+      "silent": {
+        "cached_tokens": 3150720,
+        "input_tokens": 6151674,
+        "median_seconds": 13.216025166446343,
+        "n": 512,
+        "output_tokens": 263481,
+        "rate_limits": 70,
+        "reasoning_tokens": 133426,
+        "retained": 30,
+        "retries": 70,
+        "status": {
+          "invalid": 1,
+          "ok": 511
+        },
+        "total_seconds": 8327.802534622373,
+        "turns": 512
+      }
+    },
+    "finish": "2026-12-30T23:00:02.315500+00:00",
+    "receive": {
+      "cached_tokens": 9259008,
+      "input_tokens": 18475280,
+      "median_seconds": 13.179569270927459,
+      "n": 1536,
+      "output_tokens": 762324,
+      "rate_limits": 179,
+      "reasoning_tokens": 370280,
+      "retained": 68,
+      "retries": 179,
+      "status": {
+        "invalid": 5,
+        "ok": 1531
+      },
+      "total_seconds": 24019.39086671383,
+      "turns": 1536
+    },
+    "scout": {
+      "cached_tokens": 2275328,
+      "input_tokens": 3028543,
+      "median_seconds": 2.4410124169662595,
+      "n": 256,
+      "output_tokens": 4431,
+      "rate_limits": 0,
+      "reasoning_tokens": 569,
+      "retained": 0,
+      "retries": 0,
+      "status": {
+        "ok": 256
+      },
+      "total_seconds": 663.616047634976,
+      "turns": 256
+    },
+    "start": "2026-12-30T22:02:56.160734+00:00"
+  }
+}
