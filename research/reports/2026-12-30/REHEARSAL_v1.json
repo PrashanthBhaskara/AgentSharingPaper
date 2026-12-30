@@ -1,0 +1,226 @@
+{
+  "fits": {
+    "core": {
+      "groups": 6,
+      "labels": 88,
+      "ranked_pairs": 12
+    },
+    "regime": {
+      "groups": 8,
+      "labels": 64,
+      "ranked_pairs": 22
+    }
+  },
+  "roles": [
+    "black-box",
+    "generalist",
+    "interaction",
+    "sparse-linear",
+    "transform"
+  ],
+  "scope": "Scripted integration checks and fixed CPU fits only. No LLM evidence.",
+  "source": {
+    ".claude/agents/researcher-black-box.md": "cd2cb211faa9949f6ee77e93cf67d2fe2073980db48b7b0f0cd708b4755fb553",
+    ".claude/agents/researcher-generalist.md": "11db176ef390dc2c079fa7f3d54567e220a6119f9bc4dafd5fe2372cfccb8a8c",
+    ".claude/agents/researcher-interaction.md": "93cc6eca6db74b726e415815601f4b23790973c513d0586883adf59f6b45f07f",
+    ".claude/agents/researcher-sparse-linear.md": "a96520ce07515f3bb7831652f7677e03ac4701e70d7d3981f1b6f76f989b8b1a",
+    ".claude/agents/researcher-transform.md": "58a53022d618e08a7097b395db9b2524405da1a24e4e1b74bfc62a97d823d931",
+    ".claude/agents/transfer-evaluator.md": "9f9eb810b6e16bb8d5dbd274a1d7fce7aaab2c24012e45796b0b6e4ecb5a9ba2",
+    "dataset/generate.py": "2c21488e568645bd00e8714ce36a57d890b811eb04a098f4f22a784518e8bdbe",
+    "dataset/generate_regime.py": "f332d81f2e74c6187eeedbc50f864aafab6b4d86eef45d674fd4b62895786b9a",
+    "experiments/sharing_v1/__init__.py": "8cb1330e18820c3dbc76fcc2a74e209da99943eed887c90726e080763722ec63",
+    "experiments/sharing_v1/__main__.py": "5507719b48659459b164d77e2400927299590dbdfbf9ec1bd2f5002cc2590c9f",
+    "experiments/sharing_v1/analysis.py": "b1c1c4eacdc3ff047e0c729464c051c7b4999744904350f66f7fc753fa09a221",
+    "experiments/sharing_v1/archive.py": "2239e9e17b83cb2c7f9bf9fe0e63bbd5abe9df2a7aad67f8f199d31b2e831d2a",
+    "experiments/sharing_v1/driver.py": "c36b34c35e5430936d99dbe41b0582ea10081f098929e1b7e085c355a48d3bc9",
+    "experiments/sharing_v1/grade_submission.py": "5f09cca871466638346d1fd66cf50a3b70911ed45a3f682e36c8f56f47cce7ab",
+    "experiments/sharing_v1/grading.py": "92ac6ad4210e4233962db9fd23df3d4b58cab8ebdef24b4848963579ed02e835",
+    "experiments/sharing_v1/legacy.py": "0bbb2b76b3c5a4245fa9e2b7374ffaf5264d56ac9ea18ee68d0ab2223ab01c7c",
+    "experiments/sharing_v1/native.py": "0a63fb6de8ddb26ddfb50521140e2f273db26b70dc43eeb3a3d80cd8d5e6da79",
+    "experiments/sharing_v1/protocol.py": "15b29034345f7c8d76f91cc923bcf830abcb97ce9113f4e8903920b173ab806d",
+    "experiments/sharing_v1/rehearse.py": "9c6af3cb25406a2085bb8c6baecb29e8efc2fc2177cf68a96e86259600df21f8",
+    "experiments/sharing_v1/researcher.py": "c1985252ca8e1f01b8a7da876d637cf02a39213a2358a8d47c62650073e777c8",
+    "experiments/sharing_v1/tasks.py": "03b406a6d55a7451ec2637084b6c6a6f7233d1c322ca1ed4c828f7dce6939706",
+    "experiments/sharing_v1/test_workflow.py": "788a42f6b2e82155b677d97b3b6adf04aa6ecbb2ee45a5d51449e93d99cfbffb",
+    "harness/checks.py": "a53500588ba1b9692784d067a11b42a23f564035b48d0a2b3d55196dcf400940",
+    "harness/evaluate.py": "14822e3f7661b8e2e3cceb8209a24a23adacc1ff3fcb05819c875f7e606dfaa0",
+    "harness/runner.py": "4d8f2ff4868d3da11f38be25cb51a00d0f6d514e14a6b8cc254dfbb2b6134298",
+    "pilot/core.py": "8a92d683161a7a57f2f490a5e2696e3e6e7384814c4f729441bcd3509d899e0e",
+    "pilot/evaluator.py": "2f627e75ec73072b5d16b872f8c030ef2f9784646dadd18ab35e933740adf40d",
+    "pilot/oracle.py": "44befa255c3b07d7702af58399a4e11c8ace30a3f7874a0c5e7a53b5a38f44e3",
+    "pilot/sandbox.py": "4beca8f1e313ba1706774340e477949e275856c2b9023e6efa772cc0d2dabee9"
+  },
+  "suites": {
+    "bank": {
+      "candidate_counts": {},
+      "ceiling": 0,
+      "continuations": 0,
+      "contrasts": {},
+      "decisions": 0,
+      "tasks": 11,
+      "team_sessions": 0
+    },
+    "controls": {
+      "candidate_counts": {
+        "1": 1,
+        "2": 9
+      },
+      "ceiling": 870,
+      "continuations": 240,
+      "contrasts": {
+        "natural/claim": 20,
+        "natural/corrupt": 20,
+        "natural/corrupt_minus_full": 20,
+        "natural/empty": 20,
+        "natural/full": 20,
+        "natural/full_minus_claim": 20,
+        "natural/full_minus_placebo": 20,
+        "natural/placebo": 20,
+        "pretested/claim": 20,
+        "pretested/corrupt": 20,
+        "pretested/corrupt_minus_full": 20,
+        "pretested/empty": 20,
+        "pretested/full": 20,
+        "pretested/full_minus_claim": 20,
+        "pretested/full_minus_placebo": 20,
+        "pretested/placebo": 20
+      },
+      "decisions": 750,
+      "tasks": 10,
+      "team_sessions": 0
+    },
+    "core": {
+      "candidate_counts": {
+        "1": 4,
+        "2": 20
+      },
+      "ceiling": 1392,
+      "continuations": 408,
+      "contrasts": {
+        "natural/d1": 144,
+        "natural/d2": 120
+      },
+      "decisions": 1320,
+      "tasks": 24,
+      "team_sessions": 0
+    },
+    "references": {
+      "candidate_counts": {},
+      "ceiling": 0,
+      "continuations": 0,
+      "contrasts": {},
+      "decisions": 0,
+      "tasks": 30,
+      "team_sessions": 0
+    },
+    "regime": {
+      "candidate_counts": {
+        "2": 8
+      },
+      "ceiling": 976,
+      "continuations": 312,
+      "contrasts": {
+        "natural/d1": 120,
+        "natural/d2": 72
+      },
+      "decisions": 976,
+      "tasks": 8,
+      "team_sessions": 0
+    },
+    "screen": {
+      "candidate_counts": {
+        "2": 6
+      },
+      "ceiling": 150,
+      "continuations": 120,
+      "contrasts": {
+        "natural/empty": 60
+      },
+      "decisions": 150,
+      "tasks": 6,
+      "team_sessions": 0
+    },
+    "smoke": {
+      "candidate_counts": {
+        "2": 3
+      },
+      "ceiling": 30,
+      "continuations": 18,
+      "contrasts": {
+        "natural/d1": 6,
+        "natural/d2": 6
+      },
+      "decisions": 30,
+      "tasks": 3,
+      "team_sessions": 0
+    },
+    "stress": {
+      "candidate_counts": {
+        "2": 6
+      },
+      "ceiling": 348,
+      "continuations": 108,
+      "contrasts": {
+        "natural/d1": 36,
+        "natural/d2": 36
+      },
+      "decisions": 348,
+      "tasks": 6,
+      "team_sessions": 0
+    },
+    "team": {
+      "candidate_counts": {},
+      "ceiling": 1008,
+      "continuations": 0,
+      "contrasts": {
+        "team/always": 12,
+        "team/learned": 12,
+        "team/learned_minus_always": 12,
+        "team/learned_minus_novel": 12,
+        "team/learned_minus_random": 12,
+        "team/novel": 12,
+        "team/once": 12,
+        "team/random": 12,
+        "team/solo": 12
+      },
+      "decisions": 792,
+      "tasks": 4,
+      "team_sessions": 84
+    },
+    "team_equal": {
+      "candidate_counts": {},
+      "ceiling": 1008,
+      "continuations": 0,
+      "contrasts": {
+        "team/always": 12,
+        "team/learned": 12,
+        "team/learned_minus_always": 12,
+        "team/learned_minus_novel": 12,
+        "team/learned_minus_random": 12,
+        "team/novel": 12,
+        "team/once": 12,
+        "team/random": 12,
+        "team/solo": 12
+      },
+      "decisions": 1008,
+      "tasks": 4,
+      "team_sessions": 84
+    },
+    "timing": {
+      "candidate_counts": {
+        "1": 1,
+        "2": 9
+      },
+      "ceiling": 580,
+      "continuations": 180,
+      "contrasts": {
+        "natural/early": 60,
+        "natural/early_minus_late": 60,
+        "natural/late": 60
+      },
+      "decisions": 580,
+      "tasks": 10,
+      "team_sessions": 0
+    }
+  }
+}
