@@ -1,0 +1,8 @@
+{
+  "base_one": "x076 linear r1=-0.1623 r2=-0.0995 n=150 each",
+  "base_two": "x015 square r1=+0.1361 r2=+0.0501 n=150 each",
+  "effort": "high",
+  "inbound": "x010 tanh__ r1=+0.3016 r2=+0.2679 n=150 each",
+  "model": "gpt-6.3-astra",
+  "note": "x074 linear r1=+0.2576 r2=+0.3162 n=150 each"
+}

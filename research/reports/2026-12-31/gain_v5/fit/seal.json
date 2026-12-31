@@ -1,0 +1,22 @@
+{
+  "calibration_jobs": 480,
+  "messages": "e28cd801dce65f74f818bdcda6085071f8f2eec3ca40d1446fd3fc601f300a34",
+  "sha256": {
+    "experiments/sharing_v5/design.py": "76bafedb3fd4e214372c5dd49ff488bf92405217e6dda5ef15149a028b0572f6",
+    "experiments/sharing_v5/fit.py": "dd5972e4f55deb4161b555671f6deebd10a11ef19c1ffa53d19ac0e6c9794566",
+    "experiments/sharing_v5/operator_cli.py": "25b736b1505537b9937a11ba57d922211af1222e98f91913aa002a12aa53f55d",
+    "experiments/sharing_v5/router.py": "bbe240d35692a2616eddd26000e58f79d78cfadbe902055c05860d4495da2faf",
+    "experiments/sharing_v5/score.py": "f0b49d6178d6912a96c1f9947d28f0144d0f109e2a3481ba062acf77be43de03",
+    "research/plans/2026-12-31/RESERVED_v5.json": "790dee4adcaef1e596e3f626a018ee9a06685697851b7334103a3183b0a7800d",
+    "research/reports/2026-12-31/gain_v5/calibration/continuations.csv": "e686c2104d09a3fa7945bdb5688383f0115e75f3998ba35138fa85492b1b0598",
+    "research/reports/2026-12-31/gain_v5/calibration/lock.json": "9f2f815aff98024b11b5dd7a12aad28affe7c99796488f65fd6035718283636b",
+    "research/reports/2026-12-31/gain_v5/calibration_menu.csv": "11d8c06a315aff4281d2fdf3e056f6abba90ad90eda718ca2f0a3a342e2bbbc7",
+    "research/reports/2026-12-31/gain_v5/fit/decisions.csv": "a23cfbf22fd71d3516f90acf5635c56f015ea86a55c01502da4208aa2093f066",
+    "research/reports/2026-12-31/gain_v5/fit/example.json": "d647ea38f170db823485f46cf510263d969542d3eb5c6da41f650ff8fc810610",
+    "research/reports/2026-12-31/gain_v5/fit/model.json": "72ad58fd6d231a110d947dac9056d732e9c9e2f6a60ccefdd2427d8e0639023a",
+    "research/reports/2026-12-31/gain_v5/fit/oof.csv": "8ddaf3db34f039d9ceedaa7814df6e9282bcdffe41356745981fe19e21b0989d",
+    "research/reports/2026-12-31/gain_v5/test_menu.csv": "608458954cf077b8d1f90851cb007a737754f68e4c5882b29ba61a468c405db6"
+  },
+  "test_jobs_started": 0,
+  "utc": "2026-12-31T01:03:59.383235+00:00"
+}
