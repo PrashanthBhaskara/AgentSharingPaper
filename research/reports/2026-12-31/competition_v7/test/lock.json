@@ -1,0 +1,457 @@
+{
+  "freeze": {
+    "schedules": {
+      "receive": "8f9b0fd993e3d0e4d08060cffc7e9ffc13d5502621e7e94801bff0b31c484393",
+      "scout": "5a97afe7abbfb73549fd43cb05dae4f4ca97b221a65290fb7d2991ddd24e651c"
+    },
+    "source": {
+      "experiments/sharing_v2/design.py": "6e5e01dd03837e09487602acfa0c9d2cf8f31653aa71c182f7d183ea568a38ad",
+      "experiments/sharing_v2/dispatch.py": "62640cf60d7116a82575cf22a2f870690401e17c18f78cd44be1cedb9e280be5",
+      "experiments/sharing_v6/bank.py": "8bba431c416315f05bfc8be78f7857a6cb3880f8095426b4a5428afda7d7dcef",
+      "experiments/sharing_v7/__init__.py": "54b2e61938f4c1bf2bfe98699014f67c30f7c789167cb514ddbd76ea8985dd75",
+      "experiments/sharing_v7/bank.py": "a7d2961a2cf084606d5f19290d2cc137c79509f73bacb7a806bb6dcaab0c4f59",
+      "experiments/sharing_v7/design.py": "3f150d4f7a8e72aac3aac6aba3162169bb46162c21ef5d2e8947bcaaed231443",
+      "experiments/sharing_v7/operator_cli.py": "afb33b2b630056eb0ef17e8e59949f5d60208541a47a99f847039eef642cfcbc",
+      "experiments/sharing_v7/sources.py": "30c0d6d089bb07c785bb5f8152f3336e8d5ccb406b232a08f5aca5ffa85bf449",
+      "research/plans/2026-12-31/competition_v7/BANK_v7.json": "b9037a3ac95a9da4dbde0fda8306d7568cf196c7dac5b2c360576f90b8df6481",
+      "research/plans/2026-12-31/competition_v7/PROTOCOL_v7.md": "00abca95ad249a7a4fccdbd667346f69e30665de524f9acd5dd451448ccb93d8",
+      "research/plans/2026-12-31/competition_v7/RESERVED_v7.json": "23ab455d43c85748994f8b6cb1dcfa89451df533b6854919f93d0a729460df50"
+    }
+  },
+  "gates": [
+    {
+      "checked_at": 1798695322,
+      "hi": 48,
+      "launch": "2026-12-31T05:35:32.483067+00:00",
+      "lo": 0,
+      "stage": "scout",
+      "weekly_percent": 17
+    },
+    {
+      "checked_at": 1798695381,
+      "hi": 96,
+      "launch": "2026-12-31T05:36:31.162608+00:00",
+      "lo": 48,
+      "stage": "scout",
+      "weekly_percent": 18
+    },
+    {
+      "checked_at": 1798695441,
+      "hi": 144,
+      "launch": "2026-12-31T05:37:30.246535+00:00",
+      "lo": 96,
+      "stage": "scout",
+      "weekly_percent": 18
+    },
+    {
+      "checked_at": 1798695500,
+      "hi": 192,
+      "launch": "2026-12-31T05:38:28.843747+00:00",
+      "lo": 144,
+      "stage": "scout",
+      "weekly_percent": 18
+    },
+    {
+      "checked_at": 1798695556,
+      "hi": 240,
+      "launch": "2026-12-31T05:39:24.081598+00:00",
+      "lo": 192,
+      "stage": "scout",
+      "weekly_percent": 18
+    },
+    {
+      "checked_at": 1798695615,
+      "hi": 288,
+      "launch": "2026-12-31T05:40:23.475696+00:00",
+      "lo": 240,
+      "stage": "scout",
+      "weekly_percent": 18
+    },
+    {
+      "checked_at": 1798695674,
+      "hi": 336,
+      "launch": "2026-12-31T05:41:22.304745+00:00",
+      "lo": 288,
+      "stage": "scout",
+      "weekly_percent": 18
+    },
+    {
+      "checked_at": 1798695732,
+      "hi": 384,
+      "launch": "2026-12-31T05:42:21.250726+00:00",
+      "lo": 336,
+      "stage": "scout",
+      "weekly_percent": 18
+    },
+    {
+      "checked_at": 1798695791,
+      "hi": 432,
+      "launch": "2026-12-31T05:43:19.849403+00:00",
+      "lo": 384,
+      "stage": "scout",
+      "weekly_percent": 18
+    },
+    {
+      "checked_at": 1798695850,
+      "hi": 480,
+      "launch": "2026-12-31T05:44:19.357548+00:00",
+      "lo": 432,
+      "stage": "scout",
+      "weekly_percent": 18
+    },
+    {
+      "checked_at": 1798695909,
+      "hi": 528,
+      "launch": "2026-12-31T05:45:18.401500+00:00",
+      "lo": 480,
+      "stage": "scout",
+      "weekly_percent": 18
+    },
+    {
+      "checked_at": 1798695968,
+      "hi": 576,
+      "launch": "2026-12-31T05:46:17.529489+00:00",
+      "lo": 528,
+      "stage": "scout",
+      "weekly_percent": 18
+    },
+    {
+      "checked_at": 1798696026,
+      "hi": 624,
+      "launch": "2026-12-31T05:47:14.032676+00:00",
+      "lo": 576,
+      "stage": "scout",
+      "weekly_percent": 18
+    },
+    {
+      "checked_at": 1798696091,
+      "hi": 672,
+      "launch": "2026-12-31T05:48:19.774196+00:00",
+      "lo": 624,
+      "stage": "scout",
+      "weekly_percent": 18
+    },
+    {
+      "checked_at": 1798696157,
+      "hi": 720,
+      "launch": "2026-12-31T05:49:25.978008+00:00",
+      "lo": 672,
+      "stage": "scout",
+      "weekly_percent": 18
+    },
+    {
+      "checked_at": 1798696223,
+      "hi": 768,
+      "launch": "2026-12-31T05:50:31.840449+00:00",
+      "lo": 720,
+      "stage": "scout",
+      "weekly_percent": 18
+    },
+    {
+      "checked_at": 1798696282,
+      "hi": 816,
+      "launch": "2026-12-31T05:51:30.554029+00:00",
+      "lo": 768,
+      "stage": "scout",
+      "weekly_percent": 18
+    },
+    {
+      "checked_at": 1798696341,
+      "hi": 864,
+      "launch": "2026-12-31T05:52:29.997325+00:00",
+      "lo": 816,
+      "stage": "scout",
+      "weekly_percent": 18
+    },
+    {
+      "checked_at": 1798696400,
+      "hi": 912,
+      "launch": "2026-12-31T05:53:29.115679+00:00",
+      "lo": 864,
+      "stage": "scout",
+      "weekly_percent": 18
+    },
+    {
+      "checked_at": 1798696460,
+      "hi": 960,
+      "launch": "2026-12-31T05:54:28.284783+00:00",
+      "lo": 912,
+      "stage": "scout",
+      "weekly_percent": 18
+    },
+    {
+      "checked_at": 1798696518,
+      "hi": 1008,
+      "launch": "2026-12-31T05:55:27.004086+00:00",
+      "lo": 960,
+      "stage": "scout",
+      "weekly_percent": 18
+    },
+    {
+      "checked_at": 1798696577,
+      "hi": 1056,
+      "launch": "2026-12-31T05:56:26.023179+00:00",
+      "lo": 1008,
+      "stage": "scout",
+      "weekly_percent": 18
+    },
+    {
+      "checked_at": 1798698111,
+      "hi": 816,
+      "launch": "2026-12-31T06:22:00.839200+00:00",
+      "lo": 768,
+      "stage": "receive",
+      "weekly_percent": 19
+    },
+    {
+      "checked_at": 1798698196,
+      "hi": 864,
+      "launch": "2026-12-31T06:23:25.185727+00:00",
+      "lo": 816,
+      "stage": "receive",
+      "weekly_percent": 19
+    },
+    {
+      "checked_at": 1798698270,
+      "hi": 912,
+      "launch": "2026-12-31T06:24:39.244297+00:00",
+      "lo": 864,
+      "stage": "receive",
+      "weekly_percent": 19
+    },
+    {
+      "checked_at": 1798698379,
+      "hi": 960,
+      "launch": "2026-12-31T06:26:28.561879+00:00",
+      "lo": 912,
+      "stage": "receive",
+      "weekly_percent": 20
+    },
+    {
+      "checked_at": 1798698464,
+      "hi": 1008,
+      "launch": "2026-12-31T06:27:53.507091+00:00",
+      "lo": 960,
+      "stage": "receive",
+      "weekly_percent": 20
+    },
+    {
+      "checked_at": 1798698574,
+      "hi": 1056,
+      "launch": "2026-12-31T06:29:42.367577+00:00",
+      "lo": 1008,
+      "stage": "receive",
+      "weekly_percent": 20
+    },
+    {
+      "checked_at": 1798698633,
+      "hi": 1104,
+      "launch": "2026-12-31T06:30:41.470458+00:00",
+      "lo": 1056,
+      "stage": "receive",
+      "weekly_percent": 20
+    },
+    {
+      "checked_at": 1798698742,
+      "hi": 1152,
+      "launch": "2026-12-31T06:32:30.558066+00:00",
+      "lo": 1104,
+      "stage": "receive",
+      "weekly_percent": 20
+    },
+    {
+      "checked_at": 1798698814,
+      "hi": 1200,
+      "launch": "2026-12-31T06:33:43.405316+00:00",
+      "lo": 1152,
+      "stage": "receive",
+      "weekly_percent": 20
+    },
+    {
+      "checked_at": 1798698899,
+      "hi": 1248,
+      "launch": "2026-12-31T06:35:07.588995+00:00",
+      "lo": 1200,
+      "stage": "receive",
+      "weekly_percent": 20
+    },
+    {
+      "checked_at": 1798698983,
+      "hi": 1296,
+      "launch": "2026-12-31T06:36:31.676771+00:00",
+      "lo": 1248,
+      "stage": "receive",
+      "weekly_percent": 20
+    },
+    {
+      "checked_at": 1798699067,
+      "hi": 1344,
+      "launch": "2026-12-31T06:37:56.703672+00:00",
+      "lo": 1296,
+      "stage": "receive",
+      "weekly_percent": 20
+    },
+    {
+      "checked_at": 1798699152,
+      "hi": 1392,
+      "launch": "2026-12-31T06:39:20.948223+00:00",
+      "lo": 1344,
+      "stage": "receive",
+      "weekly_percent": 20
+    },
+    {
+      "checked_at": 1798699236,
+      "hi": 1440,
+      "launch": "2026-12-31T06:40:45.218789+00:00",
+      "lo": 1392,
+      "stage": "receive",
+      "weekly_percent": 20
+    },
+    {
+      "checked_at": 1798699320,
+      "hi": 1488,
+      "launch": "2026-12-31T06:42:09.591576+00:00",
+      "lo": 1440,
+      "stage": "receive",
+      "weekly_percent": 20
+    },
+    {
+      "checked_at": 1798699430,
+      "hi": 1536,
+      "launch": "2026-12-31T06:44:00.076622+00:00",
+      "lo": 1488,
+      "stage": "receive",
+      "weekly_percent": 20
+    },
+    {
+      "checked_at": 1798699515,
+      "hi": 1584,
+      "launch": "2026-12-31T06:45:24.047266+00:00",
+      "lo": 1536,
+      "stage": "receive",
+      "weekly_percent": 20
+    },
+    {
+      "checked_at": 1798699597,
+      "hi": 1632,
+      "launch": "2026-12-31T06:46:46.397632+00:00",
+      "lo": 1584,
+      "stage": "receive",
+      "weekly_percent": 21
+    },
+    {
+      "checked_at": 1798699681,
+      "hi": 1680,
+      "launch": "2026-12-31T06:48:10.471910+00:00",
+      "lo": 1632,
+      "stage": "receive",
+      "weekly_percent": 21
+    },
+    {
+      "checked_at": 1798699766,
+      "hi": 1728,
+      "launch": "2026-12-31T06:49:34.615364+00:00",
+      "lo": 1680,
+      "stage": "receive",
+      "weekly_percent": 21
+    },
+    {
+      "checked_at": 1798699847,
+      "hi": 1776,
+      "launch": "2026-12-31T06:50:56.584040+00:00",
+      "lo": 1728,
+      "stage": "receive",
+      "weekly_percent": 21
+    },
+    {
+      "checked_at": 1798699913,
+      "hi": 1824,
+      "launch": "2026-12-31T06:52:02.456064+00:00",
+      "lo": 1776,
+      "stage": "receive",
+      "weekly_percent": 21
+    },
+    {
+      "checked_at": 1798700023,
+      "hi": 1872,
+      "launch": "2026-12-31T06:53:51.931753+00:00",
+      "lo": 1824,
+      "stage": "receive",
+      "weekly_percent": 21
+    },
+    {
+      "checked_at": 1798700082,
+      "hi": 1920,
+      "launch": "2026-12-31T06:54:50.861847+00:00",
+      "lo": 1872,
+      "stage": "receive",
+      "weekly_percent": 21
+    },
+    {
+      "checked_at": 1798700191,
+      "hi": 1968,
+      "launch": "2026-12-31T06:56:40.199492+00:00",
+      "lo": 1920,
+      "stage": "receive",
+      "weekly_percent": 21
+    },
+    {
+      "checked_at": 1798700265,
+      "hi": 2016,
+      "launch": "2026-12-31T06:57:54.381708+00:00",
+      "lo": 1968,
+      "stage": "receive",
+      "weekly_percent": 21
+    },
+    {
+      "checked_at": 1798700349,
+      "hi": 2064,
+      "launch": "2026-12-31T06:59:19.863748+00:00",
+      "lo": 2016,
+      "stage": "receive",
+      "weekly_percent": 21
+    },
+    {
+      "checked_at": 1798700435,
+      "hi": 2112,
+      "launch": "2026-12-31T07:00:44.025466+00:00",
+      "lo": 2064,
+      "stage": "receive",
+      "weekly_percent": 21
+    },
+    {
+      "checked_at": 1798700519,
+      "hi": 2160,
+      "launch": "2026-12-31T07:02:08.030308+00:00",
+      "lo": 2112,
+      "stage": "receive",
+      "weekly_percent": 21
+    },
+    {
+      "checked_at": 1798700603,
+      "hi": 2208,
+      "launch": "2026-12-31T07:03:32.427770+00:00",
+      "lo": 2160,
+      "stage": "receive",
+      "weekly_percent": 21
+    },
+    {
+      "checked_at": 1798700695,
+      "hi": 2256,
+      "launch": "2026-12-31T07:05:04.108051+00:00",
+      "lo": 2208,
+      "stage": "receive",
+      "weekly_percent": 21
+    },
+    {
+      "checked_at": 1798700780,
+      "hi": 2280,
+      "launch": "2026-12-31T07:06:28.631438+00:00",
+      "lo": 2256,
+      "stage": "receive",
+      "weekly_percent": 21
+    }
+  ],
+  "menus": "38a83ea5274ecfd11ff82680bb43011de71f6200e8775ec31bd7c90e4a11be02",
+  "prompts": "248b82b2fa2e41b64e109f72750501836a50fc6e6be0807c342ff9f01d50df01"
+}
