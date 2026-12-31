@@ -1,0 +1,67 @@
+{
+  "budget": 96,
+  "effort": "low",
+  "model": "gpt-6.3-astra",
+  "records": [
+    {
+      "agree": 8,
+      "audit": 237,
+      "check": 237,
+      "fit": 120,
+      "kind": "T",
+      "losses": 0,
+      "margin": 0,
+      "positive": 7,
+      "r1": 77,
+      "r2": 38,
+      "raw_r1": 0.774597,
+      "raw_r2": 0.377964,
+      "wins": 0
+    },
+    {
+      "agree": 7,
+      "audit": 250,
+      "check": 250,
+      "fit": 250,
+      "kind": "X",
+      "losses": 5,
+      "margin": 225,
+      "positive": 8,
+      "r1": 0,
+      "r2": 0,
+      "raw_r1": 0.0,
+      "raw_r2": 0.0,
+      "wins": 3
+    },
+    {
+      "agree": 3,
+      "audit": 194,
+      "check": 278,
+      "fit": 28,
+      "kind": "T",
+      "losses": 2,
+      "margin": 376,
+      "positive": 2,
+      "r1": 100,
+      "r2": 38,
+      "raw_r1": 1.0,
+      "raw_r2": 0.377964,
+      "wins": 6
+    },
+    {
+      "agree": 7,
+      "audit": 296,
+      "check": 131,
+      "fit": 120,
+      "kind": "X",
+      "losses": 1,
+      "margin": 64,
+      "positive": 8,
+      "r1": 77,
+      "r2": 77,
+      "raw_r1": 0.774597,
+      "raw_r2": 0.774597,
+      "wins": 0
+    }
+  ]
+}
