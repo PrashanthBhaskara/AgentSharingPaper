@@ -1,0 +1,50 @@
+{
+  "effort": "high",
+  "model": "gpt-6-luna",
+  "records": [
+    {
+      "agree_a": 16,
+      "agree_b": 16,
+      "id": "77f1591c0115",
+      "loss1": 0.027778,
+      "loss2": 0.027778,
+      "positive": 8,
+      "r1": 1.0,
+      "r2": 1.0,
+      "shifted": 0
+    },
+    {
+      "agree_a": 16,
+      "agree_b": 16,
+      "id": "42e4334a5eae",
+      "loss1": 0.027778,
+      "loss2": 0.027778,
+      "positive": 8,
+      "r1": 1.0,
+      "r2": 1.0,
+      "shifted": 0
+    },
+    {
+      "agree_a": 16,
+      "agree_b": 16,
+      "id": "a2717c092066",
+      "loss1": 0.027778,
+      "loss2": 0.027778,
+      "positive": 8,
+      "r1": 1.0,
+      "r2": 1.0,
+      "shifted": 1
+    },
+    {
+      "agree_a": 16,
+      "agree_b": 16,
+      "id": "6111c26f2d22",
+      "loss1": 0.027778,
+      "loss2": 0.027778,
+      "positive": 8,
+      "r1": 1.0,
+      "r2": 1.0,
+      "shifted": 0
+    }
+  ]
+}
