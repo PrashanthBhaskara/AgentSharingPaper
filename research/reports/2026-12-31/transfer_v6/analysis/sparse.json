@@ -1,0 +1,13 @@
+{
+  "changed": 17,
+  "ignored_both": 70,
+  "mean_omitted_weight": 0.00980392156862745,
+  "pairs_changed": 13,
+  "reference": {
+    "arrangements": 32,
+    "nonzero": 5,
+    "one_sided_p": 0.46875
+  },
+  "zero_full_weight": 207,
+  "zero_omitted_weight": 16
+}

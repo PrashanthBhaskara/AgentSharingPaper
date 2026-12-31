@@ -1,0 +1,548 @@
+{
+  "account_scope": "Included ChatGPT Pro Codex use with no API keys, purchases or paid fallback. The weekly percentage is account-wide. Unchanged refers to the returned credit balance relative to preflight. No account IDs, credit amounts or credentials recorded in this file.",
+  "aggregate": {
+    "cached_input_tokens": 17300864,
+    "input_tokens": 27780343,
+    "output_tokens": 185680,
+    "rate_limits": 215,
+    "reasoning_output_tokens": 130900,
+    "reconnects": 215,
+    "wall_seconds": 3532.391023,
+    "worker_seconds": 14843.098139782902
+  },
+  "allowance_checks": [
+    {
+      "epoch": 1798690570,
+      "label": "preflight",
+      "ok": true,
+      "pct": 14,
+      "stamp": "2026-12-31 04:16:10 UTC",
+      "unchanged": true
+    },
+    {
+      "epoch": 1798690900,
+      "label": "pre-dispatch",
+      "ok": true,
+      "pct": 14,
+      "stamp": "2026-12-31 04:21:40 UTC",
+      "unchanged": true
+    },
+    {
+      "epoch": 1798690907,
+      "label": "scout 0..47",
+      "ok": true,
+      "pct": 14,
+      "stamp": "2026-12-31 04:21:47 UTC",
+      "unchanged": true
+    },
+    {
+      "epoch": 1798690966,
+      "label": "scout 48..95",
+      "ok": true,
+      "pct": 14,
+      "stamp": "2026-12-31 04:22:46 UTC",
+      "unchanged": true
+    },
+    {
+      "epoch": 1798691025,
+      "label": "scout 96..143",
+      "ok": true,
+      "pct": 14,
+      "stamp": "2026-12-31 04:23:45 UTC",
+      "unchanged": true
+    },
+    {
+      "epoch": 1798691084,
+      "label": "scout 144..191",
+      "ok": true,
+      "pct": 14,
+      "stamp": "2026-12-31 04:24:44 UTC",
+      "unchanged": true
+    },
+    {
+      "epoch": 1798691140,
+      "label": "scout 192..239",
+      "ok": true,
+      "pct": 14,
+      "stamp": "2026-12-31 04:25:40 UTC",
+      "unchanged": true
+    },
+    {
+      "epoch": 1798691199,
+      "label": "scout 240..287",
+      "ok": true,
+      "pct": 14,
+      "stamp": "2026-12-31 04:26:39 UTC",
+      "unchanged": true
+    },
+    {
+      "epoch": 1798691258,
+      "label": "scout 288..335",
+      "ok": true,
+      "pct": 14,
+      "stamp": "2026-12-31 04:27:38 UTC",
+      "unchanged": true
+    },
+    {
+      "epoch": 1798691317,
+      "label": "scout 336..383",
+      "ok": true,
+      "pct": 14,
+      "stamp": "2026-12-31 04:28:37 UTC",
+      "unchanged": true
+    },
+    {
+      "epoch": 1798691377,
+      "label": "scout 384..431",
+      "ok": true,
+      "pct": 14,
+      "stamp": "2026-12-31 04:29:37 UTC",
+      "unchanged": true
+    },
+    {
+      "epoch": 1798691436,
+      "label": "scout 432..479",
+      "ok": true,
+      "pct": 14,
+      "stamp": "2026-12-31 04:30:36 UTC",
+      "unchanged": true
+    },
+    {
+      "epoch": 1798691492,
+      "label": "scout 480..527",
+      "ok": true,
+      "pct": 14,
+      "stamp": "2026-12-31 04:31:32 UTC",
+      "unchanged": true
+    },
+    {
+      "epoch": 1798691551,
+      "label": "scout 528..575",
+      "ok": true,
+      "pct": 14,
+      "stamp": "2026-12-31 04:32:31 UTC",
+      "unchanged": true
+    },
+    {
+      "epoch": 1798691610,
+      "label": "scout 576..623",
+      "ok": true,
+      "pct": 14,
+      "stamp": "2026-12-31 04:33:30 UTC",
+      "unchanged": true
+    },
+    {
+      "epoch": 1798691670,
+      "label": "scout 624..671",
+      "ok": true,
+      "pct": 14,
+      "stamp": "2026-12-31 04:34:30 UTC",
+      "unchanged": true
+    },
+    {
+      "epoch": 1798691728,
+      "label": "scout 672..719",
+      "ok": true,
+      "pct": 14,
+      "stamp": "2026-12-31 04:35:28 UTC",
+      "unchanged": true
+    },
+    {
+      "epoch": 1798691787,
+      "label": "scout 720..767",
+      "ok": true,
+      "pct": 14,
+      "stamp": "2026-12-31 04:36:27 UTC",
+      "unchanged": true
+    },
+    {
+      "epoch": 1798691847,
+      "label": "scout 768..815",
+      "ok": true,
+      "pct": 14,
+      "stamp": "2026-12-31 04:37:27 UTC",
+      "unchanged": true
+    },
+    {
+      "epoch": 1798691904,
+      "label": "scout 816..863",
+      "ok": true,
+      "pct": 15,
+      "stamp": "2026-12-31 04:38:24 UTC",
+      "unchanged": true
+    },
+    {
+      "epoch": 1798691964,
+      "label": "scout 864..911",
+      "ok": true,
+      "pct": 15,
+      "stamp": "2026-12-31 04:39:24 UTC",
+      "unchanged": true
+    },
+    {
+      "epoch": 1798692023,
+      "label": "scout 912..959",
+      "ok": true,
+      "pct": 15,
+      "stamp": "2026-12-31 04:40:23 UTC",
+      "unchanged": true
+    },
+    {
+      "epoch": 1798692082,
+      "label": "scout 960..1007",
+      "ok": true,
+      "pct": 15,
+      "stamp": "2026-12-31 04:41:22 UTC",
+      "unchanged": true
+    },
+    {
+      "epoch": 1798692141,
+      "label": "scout 1008..1055",
+      "ok": true,
+      "pct": 15,
+      "stamp": "2026-12-31 04:42:21 UTC",
+      "unchanged": true
+    },
+    {
+      "epoch": 1798692200,
+      "label": "scout 1056..1103",
+      "ok": true,
+      "pct": 15,
+      "stamp": "2026-12-31 04:43:20 UTC",
+      "unchanged": true
+    },
+    {
+      "epoch": 1798692259,
+      "label": "scout 1104..1151",
+      "ok": true,
+      "pct": 15,
+      "stamp": "2026-12-31 04:44:19 UTC",
+      "unchanged": true
+    },
+    {
+      "epoch": 1798692325,
+      "label": "scout finished",
+      "ok": true,
+      "pct": 15,
+      "stamp": "2026-12-31 04:45:25 UTC",
+      "unchanged": true
+    },
+    {
+      "epoch": 1798692339,
+      "label": "receive 0..47",
+      "ok": true,
+      "pct": 15,
+      "stamp": "2026-12-31 04:45:39 UTC",
+      "unchanged": true
+    },
+    {
+      "epoch": 1798692423,
+      "label": "receive 48..95",
+      "ok": true,
+      "pct": 15,
+      "stamp": "2026-12-31 04:47:03 UTC",
+      "unchanged": true
+    },
+    {
+      "epoch": 1798692507,
+      "label": "receive 96..143",
+      "ok": true,
+      "pct": 15,
+      "stamp": "2026-12-31 04:48:27 UTC",
+      "unchanged": true
+    },
+    {
+      "epoch": 1798692591,
+      "label": "receive 144..191",
+      "ok": true,
+      "pct": 15,
+      "stamp": "2026-12-31 04:49:51 UTC",
+      "unchanged": true
+    },
+    {
+      "epoch": 1798692682,
+      "label": "receive 192..239",
+      "ok": true,
+      "pct": 15,
+      "stamp": "2026-12-31 04:51:22 UTC",
+      "unchanged": true
+    },
+    {
+      "epoch": 1798692766,
+      "label": "receive 240..287",
+      "ok": true,
+      "pct": 15,
+      "stamp": "2026-12-31 04:52:46 UTC",
+      "unchanged": true
+    },
+    {
+      "epoch": 1798692862,
+      "label": "receive 288..335",
+      "ok": true,
+      "pct": 15,
+      "stamp": "2026-12-31 04:54:22 UTC",
+      "unchanged": true
+    },
+    {
+      "epoch": 1798692937,
+      "label": "receive 336..383",
+      "ok": true,
+      "pct": 15,
+      "stamp": "2026-12-31 04:55:37 UTC",
+      "unchanged": true
+    },
+    {
+      "epoch": 1798693021,
+      "label": "receive 384..431",
+      "ok": true,
+      "pct": 15,
+      "stamp": "2026-12-31 04:57:01 UTC",
+      "unchanged": true
+    },
+    {
+      "epoch": 1798693106,
+      "label": "receive 432..479",
+      "ok": true,
+      "pct": 16,
+      "stamp": "2026-12-31 04:58:26 UTC",
+      "unchanged": true
+    },
+    {
+      "epoch": 1798693225,
+      "label": "receive finished",
+      "ok": true,
+      "pct": 16,
+      "stamp": "2026-12-31 05:00:25 UTC",
+      "unchanged": true
+    },
+    {
+      "epoch": 1798693258,
+      "label": "receive 480..527",
+      "ok": true,
+      "pct": 16,
+      "stamp": "2026-12-31 05:00:58 UTC",
+      "unchanged": true
+    },
+    {
+      "epoch": 1798693342,
+      "label": "receive 528..575",
+      "ok": true,
+      "pct": 16,
+      "stamp": "2026-12-31 05:02:22 UTC",
+      "unchanged": true
+    },
+    {
+      "epoch": 1798693426,
+      "label": "receive 576..623",
+      "ok": true,
+      "pct": 16,
+      "stamp": "2026-12-31 05:03:46 UTC",
+      "unchanged": true
+    },
+    {
+      "epoch": 1798693510,
+      "label": "receive 624..671",
+      "ok": true,
+      "pct": 16,
+      "stamp": "2026-12-31 05:05:10 UTC",
+      "unchanged": true
+    },
+    {
+      "epoch": 1798693593,
+      "label": "receive 672..719",
+      "ok": true,
+      "pct": 16,
+      "stamp": "2026-12-31 05:06:33 UTC",
+      "unchanged": true
+    },
+    {
+      "epoch": 1798693674,
+      "label": "receive 720..767",
+      "ok": true,
+      "pct": 16,
+      "stamp": "2026-12-31 05:07:54 UTC",
+      "unchanged": true
+    },
+    {
+      "epoch": 1798693758,
+      "label": "receive 768..815",
+      "ok": true,
+      "pct": 16,
+      "stamp": "2026-12-31 05:09:18 UTC",
+      "unchanged": true
+    },
+    {
+      "epoch": 1798693838,
+      "label": "receive 816..863",
+      "ok": true,
+      "pct": 16,
+      "stamp": "2026-12-31 05:10:38 UTC",
+      "unchanged": true
+    },
+    {
+      "epoch": 1798693922,
+      "label": "receive 864..911",
+      "ok": true,
+      "pct": 16,
+      "stamp": "2026-12-31 05:12:02 UTC",
+      "unchanged": true
+    },
+    {
+      "epoch": 1798694016,
+      "label": "receive 912..959",
+      "ok": true,
+      "pct": 17,
+      "stamp": "2026-12-31 05:13:36 UTC",
+      "unchanged": true
+    },
+    {
+      "epoch": 1798694100,
+      "label": "receive 960..1007",
+      "ok": true,
+      "pct": 17,
+      "stamp": "2026-12-31 05:15:00 UTC",
+      "unchanged": true
+    },
+    {
+      "epoch": 1798694193,
+      "label": "receive 1008..1055",
+      "ok": true,
+      "pct": 17,
+      "stamp": "2026-12-31 05:16:33 UTC",
+      "unchanged": true
+    },
+    {
+      "epoch": 1798694269,
+      "label": "receive 1056..1103",
+      "ok": true,
+      "pct": 17,
+      "stamp": "2026-12-31 05:17:49 UTC",
+      "unchanged": true
+    },
+    {
+      "epoch": 1798694354,
+      "label": "receive 1104..1151",
+      "ok": true,
+      "pct": 17,
+      "stamp": "2026-12-31 05:19:14 UTC",
+      "unchanged": true
+    },
+    {
+      "epoch": 1798694449,
+      "label": "receive finished",
+      "ok": true,
+      "pct": 17,
+      "stamp": "2026-12-31 05:20:49 UTC",
+      "unchanged": true
+    },
+    {
+      "epoch": 1798694461,
+      "label": "after all assignments",
+      "ok": true,
+      "pct": 17,
+      "stamp": "2026-12-31 05:21:01 UTC",
+      "unchanged": true
+    },
+    {
+      "epoch": 1798694524,
+      "label": "private and public checks complete",
+      "ok": true,
+      "pct": 17,
+      "stamp": "2026-12-31 05:22:04 UTC",
+      "unchanged": true
+    }
+  ],
+  "api_key_supplied": false,
+  "archives": "runs/dhruv_v6/transfer-20261231-v6/",
+  "batches": 48,
+  "commits": {
+    "forecasts": "09cc9e3610e7a20c70bb2874908f1f336e1f2056",
+    "method": "39707c9403386cbed19e9530df5f0d3fbe9929b4",
+    "reservation": "52f150b9b904bb07194418460001a2f74ce8f229"
+  },
+  "incremental_spend_observed_usd": 0,
+  "isolated_workdirs": "/private/tmp/transfer-20261231-v6/",
+  "known_limits": [
+    "Branch audit cannot inspect unpushed work.",
+    "These assignments share two fixed corpora per split.",
+    "The class-omission and sparse-effect diagnostics were specified during collection and are descriptive."
+  ],
+  "other_heads": [
+    "origin/refs/heads/dhruv/import-teammate-work-2026-12-28 17d875aa8595",
+    "origin/refs/heads/dhruv/proposal-and-examples 24b42c3dda6f",
+    "origin/refs/heads/evaluation-harness 5f2ae2b7a37b",
+    "origin/refs/heads/main 30f14c89d270",
+    "origin/refs/heads/pilot-agents 0b035d58f2fc",
+    "origin/refs/heads/regime-v1-dataset e6bb0b911118",
+    "origin/refs/pull/1/head 838337452ca6",
+    "origin/refs/pull/2/head e6bb0b911118",
+    "origin/refs/pull/3/head 0b035d58f2fc",
+    "personal/refs/heads/main 24b42c3dda6f"
+  ],
+  "overlap": [
+    {
+      "branch": "d08d6049d21a",
+      "checked": "2026-12-31 04:16:25 UTC",
+      "exit": 0,
+      "heads": 11,
+      "unchanged_teammates": true
+    },
+    {
+      "branch": "39707c940338",
+      "checked": "2026-12-31 04:45:44 UTC",
+      "exit": 0,
+      "heads": 11,
+      "unchanged_teammates": true
+    },
+    {
+      "branch": "09cc9e3610e7",
+      "checked": "2026-12-31 05:21:06 UTC",
+      "exit": 0,
+      "heads": 11,
+      "unchanged_teammates": true
+    }
+  ],
+  "seal_utc": "2026-12-31T05:00:35.108494+00:00",
+  "timeline": {
+    "calibration": {
+      "distinct_jobs": 480,
+      "first": "2026-12-31T04:45:47.844117+00:00",
+      "jobs": 480,
+      "last": "2026-12-31T05:00:24.761480+00:00",
+      "statuses": {
+        "ok": 480
+      },
+      "turns": 480
+    },
+    "scout": {
+      "distinct_jobs": 1152,
+      "first": "2026-12-31T04:21:56.127804+00:00",
+      "jobs": 1152,
+      "last": "2026-12-31T04:45:24.492530+00:00",
+      "statuses": {
+        "ok": 1152
+      },
+      "turns": 1152
+    },
+    "test": {
+      "distinct_jobs": 672,
+      "first": "2026-12-31T05:01:07.689418+00:00",
+      "jobs": 672,
+      "last": "2026-12-31T05:20:48.518827+00:00",
+      "statuses": {
+        "ok": 672
+      },
+      "turns": 672
+    }
+  },
+  "versions": {
+    "PIL": "10.3.0",
+    "codex_cli": "0.180.0-alpha.5.1",
+    "numpy": "1.26.4",
+    "openpyxl": "3.1.5",
+    "pandas": "2.2.3",
+    "python": "3.12.4",
+    "scipy": "1.15.3",
+    "sklearn": "1.8.0"
+  }
+}

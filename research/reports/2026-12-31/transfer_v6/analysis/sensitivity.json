@@ -1,0 +1,50 @@
+{
+  "always": {
+    "changed": 17,
+    "changed_mean": 0.00012001661040063359,
+    "harmed": 3,
+    "improved": 3,
+    "net_gain": 1.214453795720697e-05
+  },
+  "by_evidence": {
+    "duplicate": {
+      "always": 45,
+      "frozen": 0,
+      "mean_only": 23,
+      "offers": 45,
+      "uncertain": 40
+    },
+    "matched_new": {
+      "always": 123,
+      "frozen": 79,
+      "mean_only": 112,
+      "offers": 123,
+      "uncertain": 123
+    },
+    "shifted": {
+      "always": 168,
+      "frozen": 111,
+      "mean_only": 144,
+      "offers": 168,
+      "uncertain": 156
+    }
+  },
+  "frozen": {
+    "changed": 111,
+    "changed_mean": 0.0032510547672215603,
+    "harmed": 31,
+    "improved": 42,
+    "net_gain": 0.0021480183283428167
+  },
+  "interaction": {
+    "mean": 0.002145372579278008,
+    "mean_absolute": 0.013833630739383675
+  },
+  "mean_only": {
+    "changed": 37,
+    "changed_mean": 0.0024505885984348556,
+    "harmed": 9,
+    "improved": 7,
+    "net_gain": 0.000539712965131486
+  }
+}
